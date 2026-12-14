@@ -4,91 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="assets/logos/pixelconnectlogo.png">
+    <link rel="stylesheet" href="css/main.css">
     <title>Pixel Connect</title>
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        html,
-        body {
-            width: 100%;
-            min-height: 100%;
-            margin: 0;
-        }
-
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-        }
-
-        .hero {
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 100%;
-            min-height: 100vh;
-            min-height: 100svh;
-            overflow: hidden;
-            isolation: isolate;
-            background: #111;
-            color: #fff;
-            text-align: center;
-            padding: 2rem;
-        }
-
-        .hero-video {
-            position: absolute;
-            inset: 0;
-            z-index: -2;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .hero::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            z-index: -1;
-            background: linear-gradient(
-                90deg,
-                rgba(0, 0, 0, 0.68),
-                rgba(0, 0, 0, 0.30)
-            );
-        }
-
-        .hero-content {
-            width: min(900px, 100%);
-        }
-
-        .hero h1 {
-            margin: 0 0 1rem;
-            font-size: clamp(2.5rem, 7vw, 5.5rem);
-            line-height: 1.05;
-            font-weight: 700;
-        }
-
-        .hero p {
-            max-width: 680px;
-            margin: 0 auto;
-            font-size: clamp(1rem, 2.2vw, 1.35rem);
-            line-height: 1.7;
-        }
-
-        .hero h2 {
-            margin: 1.5rem 0 0;
-            font-size: clamp(1rem, 2vw, 1.4rem);
-            font-weight: 500;
-        }
-
-        @media (max-width: 600px) {
-            .hero {
-                padding: 1.5rem;
-            }
-        }
-    </style>
 </head>
 <body>
     <main>
@@ -99,11 +16,16 @@
                 Your browser does not support HTML video.
             </video>
 
-            <!-- Text displayed over the video -->
+            <!-- Text and actions displayed over the video -->
             <div class="hero-content">
                 <h1 id="hero-title">Welcome to Pixel Connect</h1>
                 <p>The home for modern students to enhance institutional student connection.</p>
                 <h2>For students of the future.</h2>
+
+                <div class="hero-actions">
+                    <a class="hero-button hero-button--learn" href="pages/about.html">Learn More</a>
+                    <a class="hero-button hero-button--signup" href="pages/signup.html">Sign Up</a>
+                </div>
             </div>
         </section>
     </main>
