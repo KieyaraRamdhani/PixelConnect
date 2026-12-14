@@ -9,6 +9,8 @@ Pixel Connect is a structured academic website aimed for providing academic acce
 ## Table of contents
 
 -[Overview](#overview)
+-[Projects Purpose](#projects-purpose)
+-[Tech Stack for the application](#tech-stack-for-the-application)
 
 ## Overview
 
