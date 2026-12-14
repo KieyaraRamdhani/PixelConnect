@@ -1,6 +1,6 @@
 # PixelConnect
 
-!
+![pixel Connect Logo](assets/logos/pixelconnectlogo.png)
 
 ## Project Description
 
