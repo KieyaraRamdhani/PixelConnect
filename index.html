@@ -6,22 +6,38 @@
     <link rel="icon" type="image/png" href="assets/logos/pixelconnectlogo.png">
     <link rel="stylesheet" href="css/main.css">
     <title>Pixel Connect</title>
+    <script src="js/app.js" defer></script>
 </head>
 <body>
+
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="brand" href="index.html" aria-label="Pixel Connect home">
+                <img src="assets/logos/pixelconnectlogo.png" alt="">
+                <span class="brand-name">Pixel Connect</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+                <span aria-hidden="true"></span>
+            </button>
+            <ul class="nav-links" id="primary-navigation">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="pages/about.html">About</a></li>
+                <li><a href="pages/feed.html">Feed</a></li>
+                <li><a href="pages/profile.html">Profile</a></li>
+                <li><a href="pages/signup.html">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
     <main>
         <section class="hero" aria-labelledby="hero-title">
-            <!-- Full-screen campus background video -->
             <video class="hero-video" autoplay muted loop playsinline>
                 <source src="assets/video/campusvideo1.mp4" type="video/mp4">
                 Your browser does not support HTML video.
             </video>
-
-            <!-- Text and actions displayed over the video -->
             <div class="hero-content">
                 <h1 id="hero-title">Welcome to Pixel Connect</h1>
                 <p>The home for modern students to enhance institutional student connection.</p>
                 <h2>For students of the future.</h2>
-
                 <div class="hero-actions">
                     <a class="hero-button hero-button--learn" href="pages/about.html">Learn More</a>
                     <a class="hero-button hero-button--signup" href="pages/signup.html">Sign Up</a>
