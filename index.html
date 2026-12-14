@@ -1,24 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <link rel="icon" type="image/jpeg" href="assets/logos/pixelconnectlogo.png">
-        <title>Pixel Connect</title>
-    </head>
-    <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="assets/logos/pixelconnectlogo.png">
+    <title>Pixel Connect</title>
 
-        <!--Main Heading-->
-        <h1>Welcome To Pixel Connect</h1>
-            <p>This is the home for student academic</p>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-            <!--Opening background video-->
-            <video width="640" height="360" autoplay muted loop playsinline>
-            <source src="assets/video/campusvideo1.mp4" type="video/mp4">
-            Video of a university campus 
+        html,
+        body {
+            width: 100%;
+            min-height: 100%;
+            margin: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .hero {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            min-height: 100vh;
+            min-height: 100svh;
+            overflow: hidden;
+            isolation: isolate;
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .hero-video {
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(
+                90deg,
+                rgba(0, 0, 0, 0.68),
+                rgba(0, 0, 0, 0.30)
+            );
+        }
+
+        .hero-content {
+            width: min(900px, 100%);
+        }
+
+        .hero h1 {
+            margin: 0 0 1rem;
+            font-size: clamp(2.5rem, 7vw, 5.5rem);
+            line-height: 1.05;
+            font-weight: 700;
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: 0 auto;
+            font-size: clamp(1rem, 2.2vw, 1.35rem);
+            line-height: 1.7;
+        }
+
+        .hero h2 {
+            margin: 1.5rem 0 0;
+            font-size: clamp(1rem, 2vw, 1.4rem);
+            font-weight: 500;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <!-- Full-screen campus background video -->
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="assets/video/campusvideo1.mp4" type="video/mp4">
+                Your browser does not support HTML video.
             </video>
 
-        <!--Subheading and text-->
-        <h2>For Students Of The future</h2>
-            <p>The home for modern students to enhance institution student connection.</p>
-    </body>
+            <!-- Text displayed over the video -->
+            <div class="hero-content">
+                <h1 id="hero-title">Welcome to Pixel Connect</h1>
+                <p>The home for modern students to enhance institutional student connection.</p>
+                <h2>For students of the future.</h2>
+            </div>
+        </section>
+    </main>
+</body>
 </html>
