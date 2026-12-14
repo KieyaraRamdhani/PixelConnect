@@ -12,6 +12,8 @@ Pixel Connect is a structured academic website aimed for providing academic acce
 
 ## Overview
 
+Unlike commercial social media platforms, Pixal Connect is designed as a structured academic engagement system aligned with institutional standards, professionalism, and data privacy expectations.
+
 ## Projects purpose
 
 This is a web application as a subset to assist learners within an organisation to create personal academic profiles, share posts and ideas with peers, enaging in a meaningful way with an instutions academic community and build collaborative academic websites.
