@@ -8,4 +8,9 @@ Pixel Connect is a structured academic website aimed for providing academic acce
 
 This is a web application as a subset to assist learners within an organisation to create personal academic profiles, share posts and ideas with peers, enaging in a meaningful way with an instutions academic community and build collaborative academic websites.
 
-## 
+## Tech Stack for the application
+
+1. HTML
+2. CSS
+3. JavaScript
+
