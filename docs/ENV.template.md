@@ -1,17 +1,19 @@
-# Environment Configuration Template
+# Environment Configuration
 
 ## Current status
-The current PixelConnect implementation is a static HTML/CSS homepage. It does not require environment variables, API keys or a server-side configuration file.
+The current Pixel Connect prototype is a static HTML/CSS/vanilla JavaScript website. It does not require environment variables, API keys or a local `.env` file.
 
-## Future configuration
-If a backend, authentication provider or external API is introduced, document required variables here using placeholder values only.
+## Browser-local data
+The sign-up demo stores profile fields in browser `localStorage`; it does not store passwords or transmit data to a server. The dashboard stores checklist completion state locally. These values are specific to the current browser profile and are not secure production storage.
 
-Example template for a future service (not currently used):
+## Future server configuration
+If a backend is introduced, document required environment variable names here without committing actual secrets. Store credentials in the hosting provider's secret manager or an ignored local environment file. Never place API keys, database passwords, signing secrets or private credentials in frontend JavaScript or public repository files.
+
+## Example future placeholders
 ```env
-# Example only — no application code currently reads these variables.
-PUBLIC_APP_NAME=PixelConnect
-API_BASE_URL=https://example.invalid
+# Illustrative placeholders only — no backend is currently configured.
+# API_BASE_URL=
+# AUTH_PROVIDER_CLIENT_ID=
 ```
 
-## Current configuration clarification
-The public website currently runs as static HTML/CSS/JavaScript and requires no environment variables. There is no configured waitlist endpoint, authentication secret, database URL or external API key. The waitlist UI is frontend-only and does not collect or store addresses. 
+Do not add real values to this template. Define the authentication, database and deployment providers before introducing configuration.
