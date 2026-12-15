@@ -15,7 +15,7 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/main.css">
     <title>Pixel Connect | Connect through learning</title>
-    <script src="js/app.js" defer></script>
+    <script src="js/app.js" defer></script>\n    <script type="module" src="js/logo-3d.js"></script>
 </head>
 <body>
     <!-- Thin progress indicator tracks the visitor's journey through the page. -->
@@ -72,6 +72,21 @@
             </div>
             <div class="intro-image reveal">
                 <img src="assets/images/universityimage1.jpg" alt="University campus buildings and student learning environment" width="900" height="650" loading="lazy">
+            </div>
+        </section>
+
+
+        <!-- The original logo artwork is used as a texture so its lettering and pixel mark stay exact. -->
+        <section class="logo-3d-section content-section" aria-labelledby="logo-3d-title">
+            <div class="logo-3d-copy reveal">
+                <p class="section-eyebrow">A new dimension</p>
+                <h2 id="logo-3d-title">The same identity. A new perspective.</h2>
+                <p>Meet the Pixel Connect logo in 3D. The original logo artwork is preserved as the front texture, while custom shaders bring the surrounding depth and light to life.</p>
+            </div>
+            <div class="logo-3d-stage reveal">
+                <img class="logo-3d-fallback" src="assets/logos/pixelconnectlogo.png" alt="Pixel Connect logo: black pixel arrows and bold Pixel Connect lettering on a pale blue background" width="652" height="293" loading="lazy">
+                <canvas class="logo-3d-canvas" aria-hidden="true"></canvas>
+                <span class="logo-3d-caption">PIXEL CONNECT / 3D STUDY</span>
             </div>
         </section>
 
