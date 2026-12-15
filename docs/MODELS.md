@@ -25,3 +25,8 @@ A future engagement record may link a student to a post and represent an approve
 
 ## Design considerations
 Before implementing these models, define identity verification, permissions, moderation, deletion, retention and privacy requirements. Avoid collecting sensitive student information unless it is necessary and properly protected.
+
+## Current implementation status
+The Student, Post and Engagement entities above remain conceptual only. No database, API or persistent storage is configured. The Feed and Profile screens are visual previews, not records or working product features.
+
+Before implementation, define minimum necessary fields, access controls, consent, moderation, retention, export and deletion requirements. Do not use real student data in mockups without appropriate permission.
