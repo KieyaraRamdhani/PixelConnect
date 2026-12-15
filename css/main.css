@@ -2474,35 +2474,7 @@ button:focus-visible {
   --pc-navy:#14213D;
   --pc-coral:#FF6B5B;
 }
-.site-header:has(+ main.subpage) {
-  position:sticky !important; top:0 !important; z-index:1000;
-  width:100% !important; margin:0 !important; padding:0 !important;
-  background:rgba(244,237,224,.97) !important;
-  border-bottom:1px solid rgba(20,33,61,.16);
-  box-shadow:none !important; backdrop-filter:blur(14px);
-}
-.site-header:has(+ main.subpage) .site-nav {
-  width:min(1320px,calc(100% - 4rem)) !important; min-height:88px !important;
-  margin:0 auto !important; padding:0 !important; border:0 !important;
-  border-radius:0 !important; background:transparent !important; box-shadow:none !important;
-  display:flex !important; align-items:center !important; justify-content:space-between !important; gap:2rem;
-}
-.site-header:has(+ main.subpage) .brand { display:flex !important; align-items:center; gap:.85rem; text-decoration:none; }
-.site-header:has(+ main.subpage) .brand img { width:46px; height:46px; object-fit:contain; }
-.site-header:has(+ main.subpage) .brand-name { color:var(--pc-navy) !important; font:600 1.65rem var(--pc-serif) !important; }
-.site-header:has(+ main.subpage) .nav-links {
-  display:flex !important; position:static !important; align-items:center; gap:clamp(1.1rem,2.5vw,2.2rem);
-  margin:0; padding:0 !important; border:0 !important; background:transparent !important; box-shadow:none !important; list-style:none;
-}
-.site-header:has(+ main.subpage) .nav-links a { color:var(--pc-navy) !important; font-size:.82rem !important; font-weight:700 !important; text-decoration:none; }
-.site-header:has(+ main.subpage) .nav-links a:not(.nav-signup) { padding:.7rem 0; border-bottom:2px solid transparent; }
-.site-header:has(+ main.subpage) .nav-links a:not(.nav-signup):hover,
-.site-header:has(+ main.subpage) .nav-links a[aria-current="page"]:not(.nav-signup) { border-color:var(--pc-coral); }
-.site-header:has(+ main.subpage) .nav-links a.nav-signup {
-  display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:.7rem 1.2rem !important;
-  border:1px solid var(--pc-navy) !important; border-radius:0 !important; background:var(--pc-navy) !important; color:var(--pc-white) !important;
-}
-.site-header:has(+ main.subpage) .nav-links a.nav-signup:hover { background:var(--pc-coral) !important; border-color:var(--pc-coral) !important; color:var(--pc-navy) !important; }
+/* Secondary pages inherit the exact shared navbar styles used by index.html. */
 main.subpage { background:var(--pc-white) !important; color:var(--pc-navy); }
 main.subpage h1,main.subpage h2,main.subpage h3 { font-family:var(--pc-serif) !important; font-weight:500 !important; letter-spacing:-.045em; }
 main.subpage .subpage-hero {
@@ -2568,29 +2540,4 @@ main.subpage + .site-footer .footer-brand span { font:500 1.6rem var(--pc-serif)
 main.subpage + .site-footer .footer-links,
 main.subpage + .site-footer .footer-meta { justify-content:flex-start !important; }
 main.subpage + .site-footer>p { color:rgba(255,254,251,.72) !important; }
-@media(max-width:900px) {
-  .site-header:has(+ main.subpage) .site-nav { width:calc(100% - 2rem) !important; min-height:74px !important; }
-  .site-header:has(+ main.subpage) .nav-links {
-    position:absolute !important; top:100% !important; right:0 !important; left:0 !important; display:none !important;
-    flex-direction:column !important; align-items:stretch !important; gap:.2rem !important; padding:1rem !important;
-    background:var(--pc-paper) !important; border-bottom:1px solid var(--pc-border) !important;
-  }
-  .site-header:has(+ main.subpage) .nav-links.is-open { display:flex !important; }
-  .site-header:has(+ main.subpage) .nav-links a:not(.nav-signup) { padding:.9rem !important; }
-  .site-header:has(+ main.subpage) .menu-toggle { display:flex !important; }
-}
-@media(max-width:650px) {
-  .site-header:has(+ main.subpage) .site-nav { min-height:68px !important; }
-  .site-header:has(+ main.subpage) .brand img { width:38px; height:38px; }
-  .site-header:has(+ main.subpage) .brand-name { font-size:1.4rem !important; }
-  main.subpage .subpage-hero { min-height:440px !important; padding:4.5rem 1.25rem 3rem !important; }
-  main.subpage .subpage-hero h1 { font-size:clamp(3.4rem,15vw,5rem) !important; }
-  main.subpage .subpage-section,
-  main.subpage .profile-preview-section,
-  main.subpage .signup-layout,
-  main.subpage .feed-demo-section,
-  main.subpage .legal-document { padding:3.5rem 1.25rem !important; }
-  main.subpage .subpage-cta { padding:4rem 1.25rem !important; }
-  main.subpage + .site-footer { padding:3rem 0 !important; }
-  main.subpage + .site-footer>* { width:calc(100% - 2.5rem); }
-}
+/* Shared responsive navbar rules above apply to every page. */
