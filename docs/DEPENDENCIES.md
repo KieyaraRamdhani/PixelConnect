@@ -22,3 +22,9 @@ A modern web browser is sufficient to preview the static homepage. A local stati
 
 ## Future dependencies
 No authentication SDK, database client, framework, icon library or CSS framework has been selected. Add a dependency only when a concrete feature requires it, and document its purpose, version and maintenance implications here.
+
+## Current external resources and browser capabilities
+- **Google Fonts / DM Sans:** loaded through a stylesheet link in the public pages. Keep system-font fallbacks so the site remains readable if the font service is unavailable.
+- **Browser APIs:** `IntersectionObserver`, `matchMedia`, event listeners and the native video API are used by client-side scripts for presentation behaviour. These enhancements should fail gracefully where unsupported.
+
+There is still no framework, package manifest, backend SDK, authentication library, database client or waitlist provider configured. No environment variables are currently required for the static site.
