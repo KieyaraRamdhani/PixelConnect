@@ -1,32 +1,29 @@
 # Conceptual Data Models
 
 ## Status
-The following are proposed conceptual entities based on the product description. They are not implemented in code, and no database schema currently exists.
+These are conceptual models for a future shared platform. The current prototype stores only a limited set of demo profile fields in browser local storage; it has no database schema or API.
 
-## Student
-Possible fields:
-- `studentId` — institution-issued identifier or internal record ID.
-- `displayName` — name shown to other permitted users.
-- `institutionEmail` — verified institutional email, if this becomes the chosen verification method.
-- `programme` — optional academic programme information.
-- `profileImageUrl` — optional profile image reference.
-- `createdAt` — account creation timestamp.
+## Local demo profile
+The registration form currently collects:
+- `fullName` — display name.
+- `email` — student email entered by the visitor; it is not verified.
+- `campus` — selected campus or study mode.
+- `studyArea` — field of study.
+- `studyYear` — selected year of study.
+- `interests` — comma-separated interest labels.
+- `bio` — short profile introduction.
+- `createdAt` — local creation timestamp.
 
-## Post
-Possible fields:
-- `postId` — unique post identifier.
-- `authorId` — reference to the student who created the post.
-- `content` — post text.
-- `createdAt` — creation timestamp.
-- `visibility` — access level, to be defined by product policy.
+The password is validated for the form experience but is not included in the saved profile object.
 
-## Engagement
-A future engagement record may link a student to a post and represent an approved interaction such as a comment or reaction.
+## Future Student entity
+A production Student model may require a server-generated ID, verified institutional identity, display name, programme, profile preferences and timestamps. Define access permissions and minimum necessary data before implementation.
+
+## Future Post entity
+A future Post may include a unique ID, author reference, content, creation timestamp, visibility and moderation status.
+
+## Future Engagement entity
+A future engagement record may represent an approved interaction such as a comment or reaction.
 
 ## Design considerations
-Before implementing these models, define identity verification, permissions, moderation, deletion, retention and privacy requirements. Avoid collecting sensitive student information unless it is necessary and properly protected.
-
-## Current implementation status
-The Student, Post and Engagement entities above remain conceptual only. No database, API or persistent storage is configured. The Feed and Profile screens are visual previews, not records or working product features.
-
-Before implementation, define minimum necessary fields, access controls, consent, moderation, retention, export and deletion requirements. Do not use real student data in mockups without appropriate permission.
+Before implementing shared models, define authentication, authorisation, verification, consent, moderation, retention, export and account deletion. Do not use real student data in mockups without appropriate permission.
