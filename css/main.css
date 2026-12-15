@@ -2462,82 +2462,67 @@ button:focus-visible {
 
 
 
+
 /* =========================================================
-   PIXEL CONNECT SUBPAGES — UNIVERSITY EDITORIAL DIRECTION
-   Applied to About, Feed, Profile, Sign Up, Privacy and Terms.
-   Homepage index.html intentionally retains its original design.
+   ABOUT, FEED AND PROFILE — MATCH THE HOMEPAGE VISUAL SYSTEM
    ========================================================= */
-:root {
-  --pc-serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --pc-paper:#F4EDE0;
-  --pc-white:#FFFEFB;
-  --pc-navy:#14213D;
-  --pc-coral:#FF6B5B;
+main.home-style-page { background:#fff; color:#171717; overflow:hidden; }
+main.home-style-page .page-hero { min-height:100vh; min-height:100svh; }
+main.home-style-page .page-hero .hero-eyebrow { margin:0 auto 1.1rem; color:rgba(255,255,255,.82); font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+main.home-style-page .page-hero h1 { max-width:1000px; margin:0 auto 1rem; color:#fff; font-size:clamp(2.8rem,7vw,5.8rem); line-height:1.04; letter-spacing:-.055em; font-weight:800; }
+main.home-style-page .page-hero h1 .accent-text { color:#FF6B5B; }
+main.home-style-page .page-hero .hero-content>p:not(.hero-eyebrow) { max-width:720px; margin:0 auto; color:rgba(255,255,255,.9); font-size:clamp(1rem,2vw,1.25rem); line-height:1.75; }
+main.home-style-page .page-hero .hero-button { border-radius:4px; }
+main.home-style-page .page-hero .hero-button--signup { background:#FF6B5B; border-color:#FF6B5B; color:#14213D; }
+main.home-style-page .page-hero .hero-button--signup:hover { background:transparent; color:#fff; }
+main.home-style-page .page-hero .hero-button--learn { border-color:#fff; color:#fff; }
+main.home-style-page .page-hero .hero-button--learn:hover { background:#fff; color:#14213D; }
+main.home-style-page .section-copy h2,
+main.home-style-page .section-heading h2,
+main.home-style-page .closing-section h2 { color:#14213D; }
+main.home-style-page .section-eyebrow { color:#FF6B5B; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+main.home-style-page .section-brand-lockup { display:flex; align-items:center; gap:.7rem; margin-bottom:1rem; }
+main.home-style-page .section-brand-lockup img { object-fit:contain; }
+main.home-style-page .text-link { color:#14213D; }
+main.home-style-page .features-section { background:#F4EDE0; }
+main.home-style-page .feature-card { border-color:rgba(20,33,61,.13); border-radius:1rem; background:#fff; }
+main.home-style-page .feature-number { color:#FF6B5B; }
+main.home-style-page .feature-card h3,
+main.home-style-page .step-card h3 { color:#14213D; }
+main.home-style-page .step-card { border-top-color:#FF6B5B; background:#F4EDE0; }
+main.home-style-page .step-card>span { color:#14213D; }
+main.home-style-page .closing-section { background:#14213D; }
+main.home-style-page .closing-section .section-eyebrow { color:#FF6B5B; }
+main.home-style-page .closing-section h2 { color:#fff; }
+main.home-style-page .closing-section>p:not(.section-eyebrow) { color:rgba(255,255,255,.8); }
+main.home-style-page .closing-section .hero-button--signup { background:#FF6B5B; border-color:#FF6B5B; color:#14213D; }
+main.home-style-page .feed-home-preview { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem; max-width:1000px; margin:0 auto; }
+main.home-style-page .feed-post { margin:0; padding:1.5rem; border:1px solid #e2e2de; border-radius:1rem; background:#fff; box-shadow:0 14px 35px rgba(20,33,61,.07); }
+main.home-style-page .feed-post h3 { color:#14213D; font-size:1.25rem; }
+main.home-style-page .feed-post>p { color:#5b5b5b; line-height:1.75; }
+main.home-style-page .post-avatar.avatar-coral { background:#FFDDD7; }
+main.home-style-page .post-avatar.avatar-blue { background:#DBE8F1; }
+main.home-style-page .post-tag { color:#C65349; }
+main.home-style-page .feed-post .post-actions { color:#46536A; }
+main.home-style-page .preview-disclaimer { margin:1.5rem auto 0; color:#777; font-size:.85rem; line-height:1.7; text-align:center; }
+main.home-style-page .profile-home-section { align-items:start; }
+main.home-style-page .profile-benefits { display:grid; gap:1rem; margin:2rem 0 0; padding:0; list-style:none; }
+main.home-style-page .profile-benefits li { display:flex; align-items:center; gap:1rem; color:#34415A; font-size:.9rem; font-weight:700; }
+main.home-style-page .profile-benefits span { color:#FF6B5B; font-size:.7rem; font-weight:900; }
+main.home-style-page .profile-card { overflow:hidden; border:1px solid #e2e2de; border-radius:1.25rem; background:#fff; box-shadow:0 18px 45px rgba(20,33,61,.1); }
+main.home-style-page .profile-cover { background:linear-gradient(120deg,#14213D,#314B70 60%,#DBE8F1); }
+main.home-style-page .profile-avatar { background:#FF6B5B; }
+main.home-style-page .profile-tags span { background:#DBE8F1; color:#14213D; }
+main.home-style-page .profile-demo-button { border-radius:6px; background:#F4EDE0; color:#14213D; }
+@media(max-width:800px) {
+  main.home-style-page .feed-home-preview { grid-template-columns:1fr; }
 }
-/* Secondary pages inherit the exact shared navbar styles used by index.html. */
-main.subpage { background:var(--pc-white) !important; color:var(--pc-navy); }
-main.subpage h1,main.subpage h2,main.subpage h3 { font-family:var(--pc-serif) !important; font-weight:500 !important; letter-spacing:-.045em; }
-main.subpage .subpage-hero {
-  min-height:500px !important; padding:clamp(5rem,8vw,7rem) max(2rem,calc((100% - 1180px)/2)) 4rem !important;
-  background:var(--pc-paper) !important;
+@media(max-width:600px) {
+  main.home-style-page .page-hero { min-height:100svh; }
+  main.home-style-page .page-hero h1 { font-size:clamp(2.6rem,12vw,4.2rem); }
+  main.home-style-page .feed-post { padding:1rem; }
+  main.home-style-page .profile-card { max-width:480px; width:100%; margin:0 auto; }
 }
-main.subpage .subpage-hero::after {
-  right:-7rem !important; bottom:-22rem !important; border-color:rgba(20,33,61,.09) !important;
-  box-shadow:0 0 0 3rem rgba(20,33,61,.018),0 0 0 7rem rgba(20,33,61,.014) !important;
+@media(prefers-reduced-motion:reduce) {
+  main.home-style-page .page-hero video { display:none; }
 }
-main.subpage .subpage-kicker { margin-bottom:2.4rem !important; letter-spacing:.15em !important; }
-main.subpage .kicker-mark { border-radius:0 !important; background:var(--pc-navy) !important; }
-main.subpage .subpage-overline { color:#A9473D !important; }
-main.subpage .subpage-hero h1 {
-  max-width:900px !important; font-size:clamp(3.8rem,8vw,7.5rem) !important;
-  line-height:.92 !important; letter-spacing:-.06em !important;
-}
-main.subpage .subpage-hero h1 em { color:#A9473D !important; font-family:var(--pc-serif) !important; font-style:italic; }
-main.subpage .subpage-lead { max-width:650px !important; color:#4E596A !important; font-size:1.08rem !important; line-height:1.85 !important; }
-main.subpage .pc-button { border-radius:0 !important; }
-main.subpage .pc-button--navy { background:var(--pc-navy) !important; }
-main.subpage .pc-button--light { background:var(--pc-paper) !important; }
-main.subpage .subpage-section,
-main.subpage .profile-preview-section,
-main.subpage .signup-layout,
-main.subpage .feed-demo-section,
-main.subpage .legal-document { padding-top:clamp(4rem,8vw,7rem) !important; padding-bottom:clamp(4rem,8vw,7rem) !important; }
-main.subpage .subpage-section { border-top:1px solid var(--pc-border) !important; }
-main.subpage .subpage-section h2,
-main.subpage .feed-intro h2,
-main.subpage .profile-preview-copy h2,
-main.subpage .signup-copy h2 { font-size:clamp(2.6rem,5vw,4.8rem) !important; }
-main.subpage .value-card,
-main.subpage .feed-sidebar,
-main.subpage .feed-post,
-main.subpage .feed-coming-note,
-main.subpage .profile-card,
-main.subpage .signup-panel { border-radius:0 !important; box-shadow:none !important; }
-main.subpage .value-card { background:var(--pc-white) !important; }
-main.subpage .feed-demo-section,
-main.subpage .signup-layout { background:var(--pc-paper) !important; }
-main.subpage .feed-post,
-main.subpage .profile-card,
-main.subpage .signup-panel { border:1px solid var(--pc-border) !important; }
-main.subpage .feed-post h3,
-main.subpage .profile-card h3,
-main.subpage .signup-panel h3 { font-size:1.8rem !important; }
-main.subpage .profile-cover { border-radius:0 !important; }
-main.subpage .profile-avatar { border-radius:50% !important; }
-main.subpage .legal-document { background:var(--pc-white) !important; }
-main.subpage .legal-toc { border-radius:0 !important; background:var(--pc-paper) !important; }
-main.subpage .legal-copy h2 { font-size:2rem !important; }
-main.subpage .subpage-cta { background:var(--pc-navy) !important; text-align:left !important; }
-main.subpage .subpage-cta>* { max-width:850px; margin-left:auto !important; margin-right:auto !important; }
-main.subpage .subpage-cta h2 { font-size:clamp(2.8rem,6vw,5.5rem) !important; }
-main.subpage + .site-footer {
-  border-top:4px solid var(--pc-coral) !important; border-radius:0 !important;
-  background:var(--pc-navy) !important; text-align:left !important;
-}
-main.subpage + .site-footer>* { width:min(1180px,calc(100% - 4rem)); margin-left:auto !important; margin-right:auto !important; }
-main.subpage + .site-footer .footer-brand { justify-content:flex-start !important; }
-main.subpage + .site-footer .footer-brand span { font:500 1.6rem var(--pc-serif) !important; }
-main.subpage + .site-footer .footer-links,
-main.subpage + .site-footer .footer-meta { justify-content:flex-start !important; }
-main.subpage + .site-footer>p { color:rgba(255,254,251,.72) !important; }
-/* Shared responsive navbar rules above apply to every page. */
