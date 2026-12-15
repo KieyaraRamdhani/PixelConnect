@@ -2661,3 +2661,32 @@ h1,h2,h3,.brand-name,.footer-brand span { font-family:var(--pc-serif); font-weig
   .hero-video { display:none; }
   .hero { background:var(--pc-navy) !important; }
 }
+
+/* Keep the editorial header consistent after scrolling. */
+.site-nav.is-scrolled,
+.site-nav.is-scrolled:hover {
+  background:transparent !important;
+  color:var(--pc-navy) !important;
+  border-color:transparent !important;
+  box-shadow:none !important;
+}
+.site-nav.is-scrolled .brand,
+.site-nav.is-scrolled .brand-name,
+.site-nav.is-scrolled .nav-links a,
+.site-nav.is-scrolled .nav-links a:not(.nav-signup):hover,
+.site-nav.is-scrolled .nav-links a[aria-current="page"] {
+  color:var(--pc-navy) !important;
+  background:transparent !important;
+}
+.site-nav.is-scrolled .nav-links a.nav-signup {
+  background:var(--pc-navy) !important;
+  color:var(--pc-white) !important;
+}
+.site-nav.is-scrolled .menu-toggle {
+  background:var(--pc-navy) !important;
+  color:var(--pc-white) !important;
+}
+@media(max-width:900px) {
+  .site-nav.is-scrolled .nav-links { background:var(--pc-paper) !important; }
+  .site-nav.is-scrolled .nav-links a { color:var(--pc-navy) !important; }
+}
