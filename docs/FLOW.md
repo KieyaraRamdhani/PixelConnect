@@ -15,3 +15,14 @@
 The product concept anticipates students discovering the platform, learning about its purpose, creating an account, setting up an academic profile and participating in an institution-focused community.
 
 This is a proposed product flow, not current working functionality. Authentication, profile creation, posting, feed interactions and persistence still need to be designed and implemented.
+
+## Current homepage visitor flow
+1. Visitor opens `index.html`; the browser loads the shared stylesheet and local media.
+2. The visitor sees the campus-video hero and can navigate through the shared menu.
+3. The navigation starts in a cream treatment. After scrolling, `js/app.js` applies the scroll-state class and the navigation changes to navy with cream links and a cream Sign Up action. The active Home link remains transparent.
+4. The visitor can review the introduction, concept previews, feature cards and the proposed three-step student journey.
+5. The How It Works section uses a cream background with navy text and coral accents.
+6. The visitor can open About, Feed, Profile, Sign Up, Privacy or Terms pages.
+7. The waitlist page is a frontend preview only; it does not submit or persist email addresses.
+
+The student journey shown on the website is a product concept. Account creation, profile persistence, posting and conversations are not currently functional.
