@@ -1269,3 +1269,19 @@ body {
 .how-section > .preview-disclaimer {
     color: #39445A;
 }
+
+
+/* Keep the active Home navigation link free of a navy button fill. */
+.site-nav .nav-links a[aria-current="page"],
+.site-nav.is-scrolled .nav-links a[aria-current="page"] {
+    background: transparent;
+    color: inherit;
+    box-shadow: none;
+}
+.site-nav .nav-links a[aria-current="page"]:hover,
+.site-nav .nav-links a[aria-current="page"]:focus-visible,
+.site-nav.is-scrolled .nav-links a[aria-current="page"]:hover,
+.site-nav.is-scrolled .nav-links a[aria-current="page"]:focus-visible {
+    background: rgba(255,107,91,.16);
+    color: inherit;
+}
