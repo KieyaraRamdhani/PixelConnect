@@ -74,6 +74,11 @@ document.addEventListener("DOMContentLoaded", () => {
   list.addEventListener("click", (event) => {
     const like = event.target.closest("[data-like]");
     const remove = event.target.closest("[data-delete]");
+    const commentsToggle = event.target.closest("[data-comments]");
+    if (commentsToggle) {
+      const panel = document.getElementById("comments-" + commentsToggle.dataset.comments);
+      if (panel) panel.hidden = !panel.hidden;
+    }
     if (like) {
       const post = posts.find((item)=>item.id===like.dataset.like);
       if (post) { post.liked = !post.liked; post.likes = Math.max(0,Number(post.likes||0)+(post.liked?1:-1)); save(); render(); }
