@@ -2196,3 +2196,29 @@ button:focus-visible {
     }
     .socials-group { padding-right: 1rem; }
 }
+
+
+/* Keep the social showcase looping while each card gently rocks in rotation. */
+.socials-track .social-card {
+    animation: social-card-rock 6.5s ease-in-out infinite alternate;
+    transform-origin: center center;
+}
+.socials-track .social-card:nth-child(2n) { animation-delay: -2.1s; }
+.socials-track .social-card:nth-child(3n) { animation-delay: -4.2s; }
+.socials-track:hover .social-card,
+.socials-track:focus-within .social-card {
+    animation-play-state: paused;
+}
+@keyframes social-card-rock {
+    from { rotate: -1.8deg; }
+    to { rotate: 1.8deg; }
+}
+.socials-marquee { scrollbar-width: none; }
+.socials-marquee::-webkit-scrollbar { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+    .socials-track .social-card {
+        animation: none;
+        rotate: none;
+    }
+}
