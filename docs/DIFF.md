@@ -1,50 +1,25 @@
 # Change Log
 
-This document summarises notable project changes. It is a human-maintained overview, not a replacement for Git commit history.
+This is a human-maintained summary of notable project changes. Git history remains the source of truth for exact file changes.
 
-## Homepage foundation
-- Replaced the basic homepage content with a full-screen campus-video hero.
-- Added a dark gradient overlay to improve foreground text legibility.
-- Added responsive heading and paragraph sizing.
-- Kept the hero content centred over the video.
+## Website foundation
+- Created a campus-video homepage and moved styling into `css/main.css`.
+- Established the cream, navy and coral visual identity.
+- Added shared navigation, mobile menu and scroll-responsive navigation.
+- Added About, Feed, Profile, Sign Up, Dashboard, Privacy and Terms pages.
+- Added campus/student-life photography and video to supporting page experiences.
 
-## Homepage calls to action
-- Added a Learn More link to `pages/about.html`.
-- Added a Sign Up link to `pages/signup.html`.
-- Added button styling, hover states and visible keyboard focus styling.
-
-## Stylesheet organisation
-- Moved homepage CSS out of `index.html` into `css/main.css`.
-- Linked the external stylesheet from the document head.
+## Registration and student tools
+- Replaced the earlier sign-up placeholder with a student registration form.
+- Added client-side field validation, password confirmation, strength feedback and a live profile preview.
+- Added local demo profile creation using browser local storage; password values are not saved.
+- Updated the Profile page to display locally saved demo profile fields.
+- Added a Dashboard with a browser-based focus timer and locally persisted study checklist.
+- Added feed topic labels and retained illustrative sample posts.
 
 ## Documentation
-- Expanded the README with project purpose, current implementation, structure and setup notes.
-- Added project architecture, limitations, constraints, decisions, dependencies, flow, roadmap and maintenance documentation.
+- Updated README with current pages, features, setup instructions, repository structure, campus imagery and clear prototype limitations.
+- Revised architecture, constraints, decisions, dependencies, roadmap and project checklist to reflect the current implementation.
 
-For exact file-level changes and timestamps, use the repository's Git commit history.
-
-## Current website updates
-- Added shared responsive navigation and a mobile menu.
-- Added a scroll-responsive navigation state: cream near the top, navy with cream links and a cream Sign Up action after scrolling.
-- Established the brand palette: cream `#F4EDE0`, navy `#14213D` and coral `#FF6B5B`.
-- Increased typography sizes and adjusted line spacing for readability.
-- Added illustrative Academic Feed and Student Profile previews, marked Coming Soon.
-- Added the proposed three-step journey: Sign up → Build your profile → Join conversations.
-- Refined the How It Works section spacing and responsive layout. It uses a cream background, navy text and coral accents.
-- Added reduced-motion handling, scroll reveal effects and Privacy/Terms draft pages.
-
-## Current product limitations
-The website is a static frontend. The Feed and Profile are illustrative mockups; student accounts, authentication, persistent profiles, posts, conversations and waitlist storage are not implemented. The waitlist page does not transmit or store email addresses. Privacy and Terms drafts require review before collecting personal information.
-
-## Recent website and design updates
-- Added shared responsive navigation and a mobile menu.
-- Added scroll-responsive navigation: cream near the top, navy with cream links and a cream Sign Up button after scrolling. The active Home link intentionally remains transparent without a navy fill.
-- Applied the brand palette: cream `#F4EDE0`, navy `#14213D`, coral `#FF6B5B`.
-- Increased body and supporting text sizes and improved line spacing.
-- Added illustrative Feed and Profile previews with Coming Soon messaging.
-- Added the proposed three-step student journey.
-- Fixed the How It Works heading/card layout and kept the section cream with navy text and coral accents.
-- Added Privacy and Terms draft pages and browser-side presentation enhancements.
-
-## Current limitations
-The site remains a static frontend. Feed/Profile previews are mockups; authentication, persistent profiles, posts and conversations are not implemented. The waitlist does not store or transmit submissions. Privacy and Terms drafts need review before personal data is collected.
+## Known product gaps
+No backend, database, real authentication, student verification, cross-device profile sync or live social feed is connected. Privacy and Terms content requires review before collecting real information. Media rights, responsive behaviour, accessibility and performance still require checks.
