@@ -35,3 +35,16 @@ For exact file-level changes and timestamps, use the repository's Git commit his
 
 ## Current product limitations
 The website is a static frontend. The Feed and Profile are illustrative mockups; student accounts, authentication, persistent profiles, posts, conversations and waitlist storage are not implemented. The waitlist page does not transmit or store email addresses. Privacy and Terms drafts require review before collecting personal information.
+
+## Recent website and design updates
+- Added shared responsive navigation and a mobile menu.
+- Added scroll-responsive navigation: cream near the top, navy with cream links and a cream Sign Up button after scrolling. The active Home link intentionally remains transparent without a navy fill.
+- Applied the brand palette: cream `#F4EDE0`, navy `#14213D`, coral `#FF6B5B`.
+- Increased body and supporting text sizes and improved line spacing.
+- Added illustrative Feed and Profile previews with Coming Soon messaging.
+- Added the proposed three-step student journey.
+- Fixed the How It Works heading/card layout and kept the section cream with navy text and coral accents.
+- Added Privacy and Terms draft pages and browser-side presentation enhancements.
+
+## Current limitations
+The site remains a static frontend. Feed/Profile previews are mockups; authentication, persistent profiles, posts and conversations are not implemented. The waitlist does not store or transmit submissions. Privacy and Terms drafts need review before personal data is collected.
