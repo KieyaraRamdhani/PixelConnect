@@ -36,3 +36,22 @@ This roadmap separates the current foundation from proposed future work. Priorit
 - [ ] Add monitoring and maintenance documentation.
 
 A phase should not be marked complete until its work has been implemented and tested.
+
+## Public website progress
+- [x] Build the responsive shared navigation and mobile menu.
+- [x] Add scroll-responsive cream-to-navy navigation styling, with cream links and Sign Up action after scrolling.
+- [x] Keep the active Home navigation link transparent.
+- [x] Apply the cream/navy/coral brand palette.
+- [x] Improve typography size, line spacing and page readability.
+- [x] Add clearly labelled Feed and Profile concept previews.
+- [x] Add the proposed three-step student journey.
+- [x] Refine the How It Works layout and responsive card spacing.
+- [x] Add Privacy and Terms draft pages.
+
+## Next priorities
+1. Manually test all pages, links, mobile breakpoints, keyboard navigation and reduced-motion behaviour.
+2. Select and connect a real waitlist provider only after deciding what information to collect and how consent/privacy will be handled.
+3. Review and finalise Privacy and Terms content before collecting personal information.
+4. Define requirements for authentication, profiles, posts, conversations and moderation before choosing backend services.
+
+The concept previews and proposed student journey are not live platform features.
