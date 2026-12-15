@@ -1,37 +1,39 @@
-# PixelConnect Architecture
+# Pixel Connect Architecture
 
 ## 1. Purpose
-PixelConnect is intended to be a structured academic community website for learners within an educational institution. Its planned capabilities include student profiles, academic posts, peer engagement and collaboration.
+Pixel Connect is a student-focused community website concept for academic introductions, shared interests, campus connection and peer learning.
 
 ## 2. Current implementation
-The repository currently contains a static HTML/CSS landing page. The home page is `index.html`; it loads `css/main.css`, displays a full-viewport campus video and presents introductory copy with two calls to action.
+The repository is a static HTML/CSS/vanilla JavaScript frontend. The homepage is `index.html`; supporting pages live in `pages/`.
 
-- **Learn More** links to `pages/about.html`.
-- **Sign Up** links to `pages/signup.html`.
-- The hero video is `assets/video/campusvideo1.mp4`.
-- The favicon/logo is `assets/logos/pixelconnectlogo.png`.
+- `index.html`: campus-video hero, project introduction and feature sections.
+- `pages/about.html`: project and campus story.
+- `pages/feed.html`: illustrative student feed and topic categories.
+- `pages/profile.html`: profile presentation populated from locally saved demo registration data.
+- `pages/signup.html`: validated registration form and live profile preview; profile fields are stored in browser local storage.
+- `pages/dashboard.html`: local study timer and checklist.
+- `pages/privacy.html` and `pages/terms.html`: draft policy pages.
 
-The destination pages and JavaScript files are currently empty placeholders. There is no server, database, authentication provider or API integration in the current implementation.
+Shared styles are in `css/main.css`; shared navigation and presentation interactions are in `js/app.js`. Feature-specific browser logic is in `js/signup.js`, `js/profile.js` and `js/dashboard.js`.
 
 ## 3. Repository layers
 | Layer | Location | Responsibility |
 |---|---|---|
-| Entry point | `index.html` | Homepage structure and content |
-| Styles | `css/main.css` | Global and homepage presentation, hero, buttons and responsive rules |
-| Future styles | `css/components.css`, `css/responsive.css` | Reserved for reusable components and separated responsive rules |
-| Future scripts | `js/` | Reserved for application, authentication, feed and profile behaviour |
-| Future pages | `pages/` | Reserved for About, Feed, Profile and Sign Up screens |
-| Static assets | `assets/` | Logo, images, technology logo and video |
+| Entry point | `index.html` | Homepage |
+| Pages | `pages/` | About, Feed, Profile, Sign Up, Dashboard, Privacy and Terms |
+| Styles | `css/` | Shared visual system and responsive page styling |
+| Scripts | `js/` | Navigation, registration demo, profile rendering and dashboard tools |
+| Media | `assets/images/`, `assets/video/` | Campus and student-life visuals |
+| Brand | `assets/logos/` | Pixel Connect logo |
+| Documentation | `docs/` | Architecture, decisions, limitations and delivery notes |
 
-## 4. Current request flow
-A visitor opens `index.html`. The browser loads the stylesheet and local media assets, then renders the hero. The visitor can follow either call-to-action link. The destination HTML files need implementation before those routes provide useful page content.
+## 4. Current data and interaction flow
+A visitor opens the homepage and navigates to Sign Up. The registration script validates the entered fields, checks for a duplicate local email and saves the profile fields (not the password) in `localStorage`. The Profile page reads that local record. The Dashboard saves its checklist state locally and runs a browser-based focus timer.
 
-## 5. Future architecture direction
-When the product expands, separate presentation, client-side behaviour and any server-side services. Add authentication and persistent storage only after selecting and documenting appropriate providers, data rules and security requirements. Do not treat planned features as implemented until they exist and have been tested.
+These are single-browser demonstrations. There is no server, database, account authentication, email verification or cross-device sync. The Feed displays illustrative content and is not a live multi-user feed.
 
-## Current website architecture (December 2026)
-The public website now includes a homepage with campus-video hero, introductory and community sections, illustrative Feed and Profile previews, feature cards, a three-step journey section and calls to action. Supporting pages include About, Feed, Profile, Sign Up, Privacy and Terms. Shared navigation is present across the public pages.
+## 5. Assets and presentation
+The site uses the cream `#F4EDE0`, navy `#14213D` and coral `#FF6B5B` palette, DM Sans typography, campus photography, the Pixel Connect logo and local campus/student-life video. The shared navigation adapts to scrolling and mobile layouts.
 
-The navigation is light near the top of the page and switches to navy after scrolling, with cream navigation text and a cream Sign Up action. The active Home link intentionally has no filled navy button background. The How It Works section uses a cream surface, navy text and coral accents. The palette is cream `#F4EDE0`, navy `#14213D` and coral `#FF6B5B`.
-
-`js/app.js` handles the mobile navigation, scroll-state class and presentation behaviours such as reduced-motion handling and reveal effects. The Feed/Profile previews are visual concepts only. Authentication, persistent profiles, posts, conversations and waitlist storage are not implemented.
+## 6. Future architecture
+Before moving beyond the prototype, define institutional eligibility, authentication, authorisation, privacy, moderation, retention and account deletion. Then select and document a backend, database and hosting approach. Do not present local demo data as secure production accounts.
