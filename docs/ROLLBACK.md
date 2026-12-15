@@ -29,3 +29,13 @@ If only one file needs restoration, inspect the file's history and restore the a
 - Confirm the logo and video asset paths remain valid.
 - Confirm the Learn More and Sign Up destinations are intentional.
 - Preview the site at desktop and mobile widths.
+
+## Current website details to verify after rollback
+- Shared navigation and mobile menu are present across the public pages; interaction code is in `js/app.js`.
+- Scroll navigation depends on the `.is-scrolled` class and CSS in `css/main.css`: cream at the top, navy with cream links and Sign Up action after scrolling.
+- The active Home navigation link intentionally has no navy fill.
+- Brand colours: cream `#F4EDE0`, navy `#14213D`, coral `#FF6B5B`.
+- How It Works uses a cream surface, navy text and coral accents.
+- Feed/Profile previews are illustrative only; waitlist storage is not connected.
+
+After restoring files, verify navigation in both scroll states, mobile menu operation, all page links, responsive section spacing and reduced-motion behaviour. Do not describe concept previews as functioning product features.
