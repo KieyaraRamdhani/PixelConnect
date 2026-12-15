@@ -744,3 +744,163 @@ body { font-family: "DM Sans", sans-serif; }
     .js-reveal .reveal { opacity: 1; transform: none; transition: none; }
     html { scroll-behavior: auto; }
 }
+
+
+/* =========================================================
+   PIXEL CONNECT BRAND PALETTE
+   Cream is the main canvas, navy anchors the interface,
+   and coral highlights important actions and details.
+   ========================================================= */
+:root {
+    --pc-cream: #F4EDE0;
+    --pc-navy: #14213D;
+    --pc-coral: #FF6B5B;
+    --pc-cream-light: #FBF7F0;
+    --pc-navy-soft: #263653;
+    --pc-coral-dark: #B9362B;
+    --pc-border: #DED4C5;
+}
+
+/* Main surfaces and typography */
+body,
+.page-main {
+    background: var(--pc-cream);
+    color: var(--pc-navy);
+}
+.page-main p,
+.section-copy > p:not(.section-eyebrow),
+.section-heading > p:not(.section-eyebrow),
+.feature-card p,
+.step-card p {
+    color: #39445A;
+}
+.section-copy h2,
+.section-heading h2,
+.feature-card h3,
+.step-card h3,
+.page-main h1,
+.text-link {
+    color: var(--pc-navy);
+}
+.section-eyebrow,
+.page-eyebrow {
+    color: #59647A;
+}
+
+/* Navigation uses navy as its anchor and coral for the main action. */
+.site-nav {
+    border-color: rgba(20,33,61,.12);
+    background: rgba(244,237,224,.94);
+    color: var(--pc-navy);
+}
+.nav-links a { color: var(--pc-navy); }
+.nav-links a:hover,
+.nav-links a:focus-visible,
+.nav-links a[aria-current="page"] {
+    background: var(--pc-navy);
+    color: var(--pc-cream);
+}
+.nav-links a.nav-signup {
+    background: var(--pc-coral);
+    color: var(--pc-navy);
+}
+.nav-links a.nav-signup:hover,
+.nav-links a.nav-signup:focus-visible {
+    background: var(--pc-navy);
+    color: var(--pc-cream);
+}
+.menu-toggle { background: var(--pc-navy); color: var(--pc-cream); }
+.nav-links a:focus-visible,
+.menu-toggle:focus-visible,
+.brand:focus-visible {
+    outline-color: var(--pc-coral);
+}
+
+/* Hero actions carry the coral accent while preserving contrast over video. */
+.hero-button--signup,
+.hero-actions .hero-button--signup,
+.closing-section .hero-button--signup {
+    border-color: var(--pc-coral);
+    background: var(--pc-coral);
+    color: var(--pc-navy);
+}
+.hero-button--signup:hover,
+.hero-button--signup:focus-visible,
+.hero-actions .hero-button--signup:hover,
+.closing-section .hero-button--signup:hover {
+    border-color: var(--pc-cream);
+    background: var(--pc-cream);
+    color: var(--pc-navy);
+}
+.hero-button--learn,
+.hero-actions .hero-button--learn {
+    border-color: var(--pc-cream);
+    color: var(--pc-cream);
+}
+.hero-button--learn:hover,
+.hero-button--learn:focus-visible {
+    background: var(--pc-cream);
+    color: var(--pc-navy);
+}
+.hero-button:focus-visible { outline-color: var(--pc-coral); }
+
+/* Cream content bands and navy feature cards create a consistent rhythm. */
+.product-section { background: var(--pc-cream-light); }
+.features-section { background: var(--pc-cream); }
+.feature-card {
+    border-color: var(--pc-border);
+    background: var(--pc-cream-light);
+}
+.feature-number { color: #59647A; }
+.feature-card .status-badge,
+.status-badge {
+    background: #F9D5CE;
+    color: var(--pc-navy);
+}
+.step-card {
+    border-top-color: var(--pc-coral);
+    background: var(--pc-cream-light);
+}
+.step-card > span { color: var(--pc-coral-dark); }
+.preview-card {
+    border-color: var(--pc-border);
+    background: var(--pc-cream-light);
+}
+.preview-caption h3 { color: var(--pc-navy); }
+.preview-caption p,
+.preview-disclaimer { color: #39445A; }
+.text-link:hover { color: var(--pc-coral-dark); }
+
+/* Community CTA and footer use navy with cream text. */
+.closing-section {
+    background: var(--pc-navy);
+    color: var(--pc-cream);
+}
+.closing-section h2 { color: var(--pc-cream); }
+.closing-section .section-eyebrow { color: #E6DCCB; }
+.site-footer {
+    background: #0E192F;
+    color: var(--pc-cream);
+}
+.footer-brand,
+.footer-links a,
+.footer-meta a { color: var(--pc-cream); }
+.site-footer small { color: #E6DCCB; }
+
+/* Waitlist form surfaces and controls follow the same palette. */
+.form-panel {
+    border-color: var(--pc-border);
+    background: var(--pc-cream-light);
+}
+.form-panel label { color: var(--pc-navy); }
+.form-panel input {
+    border-color: #A9A08F;
+    background: #fffdf9;
+    color: var(--pc-navy);
+}
+.form-panel button {
+    background: var(--pc-coral);
+    color: var(--pc-navy);
+}
+.form-panel button:hover { background: var(--pc-navy); color: var(--pc-cream); }
+.form-note,.form-status { color: #39445A; }
