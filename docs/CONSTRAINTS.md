@@ -1,41 +1,40 @@
 # Project Constraints
 
 ## Confirmed technical constraints
-- The current frontend uses standard HTML, CSS and JavaScript.
-- The homepage is a static page; no framework or build system is currently configured.
-- Styles for the homepage are stored in `css/main.css` and linked from `index.html`.
-- Local assets are referenced with repository-relative paths.
-- The hero video uses native HTML video with `autoplay`, `muted`, `loop` and `playsinline`.
+- The current frontend uses standard HTML, CSS and vanilla JavaScript.
+- No framework, package manager, build system or backend is configured.
+- Shared styling is maintained in `css/main.css`; scripts are stored in `js/`.
+- Local assets are referenced using repository-relative paths.
+- Native HTML video is used for campus and student-life media.
+- Demo registration/profile and dashboard checklist data use browser local storage.
 
-## Product and delivery constraints
-- The target audience is students within an educational institution.
-- The product is intended to support academic connection rather than operate as a general commercial social network.
-- Student privacy and appropriate access controls will be important if profiles or user-generated content are introduced.
-- The existing repository does not yet define an institution verification process, moderation policy or data-protection workflow.
-
-## Unknowns to resolve
-- Whether access will be restricted to one institution or support multiple institutions.
-- Whether accounts require institutional email verification or another verification method.
-- Which backend, database and hosting platform (if any) will be used.
-- What student data may be collected and who can view it.
-- The final brand colour values and detailed design tokens.
-- Browser support targets and performance budgets.
-
-Do not assume an unresolved item is a confirmed requirement. Record decisions in `DECISION.md`.
+## Product constraints
+- The intended audience is students within an educational community.
+- The concept focuses on academic connection, shared interests and student life.
+- Student privacy, appropriate access controls and moderation will be essential before real accounts or user-generated content are introduced.
+- The repository does not define a verified institution access process or production data-protection workflow.
 
 ## Current implementation constraints
-- The public website remains a static HTML/CSS/JavaScript frontend; no backend or database is configured.
-- `js/app.js` provides browser-side navigation and presentation interactions only.
-- The Feed and Profile areas are illustrative interface previews, not connected product features.
-- The waitlist interface is frontend-only and does not transmit or store email addresses.
-- Privacy and Terms pages are draft content and need review before collecting personal information.
-- External font loading may depend on network access; fallback fonts should remain available.
+- Sign-up is a front-end demo. It validates form input and stores profile fields in the current browser only.
+- Password values are not stored. No real authentication or password service is connected.
+- Profile data does not sync across browsers or devices.
+- Dashboard timer and checklist operate locally; checklist state is stored in local storage.
+- Feed posts are illustrative; posting and conversations are not connected.
+- Privacy and Terms pages are drafts.
+- External DM Sans font loading requires network access; system fallbacks should remain.
+- Campus video assets are sizeable and may affect loading on mobile connections.
 
-## Current brand tokens
-| Colour | Hex | Intended use |
+## Open questions
+- Which institutions and students may join?
+- What verification method is appropriate?
+- Which backend, database and hosting services will be selected?
+- What data is necessary, who may view it and how long is it retained?
+- What moderation and reporting processes are required?
+- What performance and browser support targets should be met?
+
+## Brand tokens
+| Colour | Hex | Use |
 |---|---|---|
-| Cream | `#F4EDE0` | Main page background and light surfaces |
-| Navy blue | `#14213D` | Navigation scroll state, headings and structural elements |
+| Cream | `#F4EDE0` | Main background and light surfaces |
+| Navy | `#14213D` | Navigation, headings and dark sections |
 | Coral | `#FF6B5B` | Buttons, highlights and accents |
-
-The navigation uses a light treatment at the top and a navy treatment after scrolling. The active Home link is transparent. The How It Works section uses cream with navy typography and coral accents.
