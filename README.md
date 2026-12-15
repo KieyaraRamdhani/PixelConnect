@@ -17,7 +17,7 @@ Pixel Connect is an independent student community website concept. It explores h
 
 The project is built as a responsive front-end prototype using HTML, CSS and vanilla JavaScript. It uses a campus-inspired visual identity, locally stored demo profile data and illustrative community content.
 
-> **Prototype status:** This repository does not yet have a backend or real authentication. The registration page creates a demo profile in the current browser using local storage. The dashboard checklist and study timer run in the browser. The feed contains illustrative content; it is not a live multi-user social feed.
+> **Prototype status:** This repository does not yet have a backend or real authentication. The registration page creates a demo profile in the current browser using local storage. The dashboard checklist and study timer run in the browser. The feed supports local demo posts, comments, reactions, search and topic filters; it is not a live multi-user social feed.
 
 ## Visual direction
 
@@ -143,6 +143,7 @@ Project documentation is maintained in [`docs/`](docs/):
 - [Conceptual data models](docs/MODELS.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Rollback and recovery](docs/ROLLBACK.md)
+- [Deployment guide](docs/DEPLOYMENT.md)
 
 ## Important limitations and next steps
 
