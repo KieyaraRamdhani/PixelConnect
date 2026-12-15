@@ -31,3 +31,25 @@ Use this checklist to track delivery. Checked items should represent work that h
 - [ ] Document deployment and hosting.
 - [ ] Add automated tests and CI when the project has testable application logic.
 - [ ] Review the README and this documentation after each major feature.
+
+## Current website and visual system
+- [x] Add shared responsive navigation across public pages.
+- [x] Add a mobile navigation toggle.
+- [x] Add scroll-responsive navigation: light at the top, navy with cream links and a cream Sign Up action after scrolling.
+- [x] Keep the active Home navigation link transparent rather than giving it a navy fill.
+- [x] Apply the brand palette: cream `#F4EDE0`, navy `#14213D`, coral `#FF6B5B`.
+- [x] Improve typography sizing and line spacing.
+- [x] Add illustrative Feed and Profile previews marked as upcoming concepts.
+- [x] Add the proposed three-step student journey.
+- [x] Refine the How It Works section spacing and responsive card layout; retain cream background, navy text and coral accents.
+- [x] Add Privacy and Terms draft pages.
+- [ ] Connect and test a real waitlist provider before collecting email addresses.
+- [ ] Review Privacy and Terms content before collecting personal information.
+- [ ] Manually test all pages, links, mobile breakpoints, keyboard focus and reduced-motion behaviour.
+- [ ] Verify contrast and navigation behaviour in both scroll states.
+
+## Product functionality still planned
+- [ ] Implement secure account creation and authentication.
+- [ ] Implement persistent student profiles.
+- [ ] Implement feed posts and conversations.
+- [ ] Define moderation, reporting, retention and account deletion workflows.
