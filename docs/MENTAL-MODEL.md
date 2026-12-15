@@ -17,3 +17,10 @@ At present, only a small part of the experience layer exists: the static homepag
 - Keep files organised by responsibility.
 - Prefer accessible, responsive interfaces.
 - Document significant technical decisions before adding complexity.
+
+## Current project state
+The public website has grown beyond the initial single-hero page. It includes shared responsive navigation, a video hero, project introduction, community messaging, illustrative Feed/Profile previews, Coming Soon feature cards, a proposed three-step journey and supporting information pages.
+
+The visual system uses cream `#F4EDE0`, navy `#14213D` and coral `#FF6B5B`. Navigation switches from cream near the top to navy after scrolling; the active Home link is intentionally transparent. The How It Works section remains cream with navy text and coral details.
+
+Keep the distinction clear: page layout and client-side presentation behaviour exist, but the student platform's accounts, persistent profiles, feed posts, conversations and waitlist storage do not.
