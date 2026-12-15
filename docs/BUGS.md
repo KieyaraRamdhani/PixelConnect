@@ -1,36 +1,32 @@
 # Known Issues and Limitations
 
-This file records verified gaps in the current repository. It is not a claim that every item has been reproduced as a runtime defect.
+This file distinguishes verified implementation gaps from items that still need browser testing.
 
-## Open items
-
-| ID | Item | Current status | Priority |
+## Current limitations
+| ID | Item | Status | Priority |
 |---|---|---|---|
-| PC-001 | About page is an empty placeholder | Open | High |
-| PC-002 | Sign-up page is an empty placeholder | Open | High |
-| PC-003 | Feed and profile pages are empty placeholders | Open | Medium |
-| PC-004 | JavaScript files are empty; no application behaviour is implemented | Open | Medium |
-| PC-005 | Learn More and Sign Up links lead to pages that have not yet been built | Open | High |
-| PC-006 | No authentication, database, backend or API is configured | Not implemented; product capability gap | High |
-| PC-007 | Homepage video is a large local asset; loading/performance should be checked on mobile and slower connections | Needs testing | Medium |
+| PC-001 | Registration is browser-only and not secure account authentication | Product capability gap | High |
+| PC-002 | Profile data does not sync between browsers or devices | Not implemented | High |
+| PC-003 | No backend, database or API is connected | Not implemented | High |
+| PC-004 | Feed content is illustrative; posting, comments and messaging are not connected | Not implemented | High |
+| PC-005 | No institutional email verification or student eligibility checks | Not implemented | High |
+| PC-006 | Privacy and Terms pages are drafts | Review required before real data collection | High |
+| PC-007 | Campus video files are large and need performance checks on mobile/slow connections | Needs testing | Medium |
+| PC-008 | Responsive layout, keyboard navigation, focus states and reduced-motion behaviour need manual testing | Needs testing | Medium |
+| PC-009 | Campus media usage permissions should be confirmed before public release | Verify rights/permissions | High |
+
+## Implemented browser-side behaviour
+- Shared responsive navigation and scroll-state styling.
+- Sign-up form validation, password confirmation, live profile preview and local demo profile creation.
+- Profile page reads the local profile record.
+- Dashboard timer and checklist; checklist state is saved in local storage.
+- Feed category labels and illustrative sample content.
+
+## Security and data notes
+The registration form does not store the password. Profile fields are stored in browser local storage and can be viewed or changed by anyone with access to that browser profile. This is not suitable for sensitive or production student information. Do not use a reused password in the demo.
 
 ## Verification notes
-- The homepage references `assets/video/campusvideo1.mp4` and `assets/logos/pixelconnectlogo.png`; both assets exist in the repository.
-- The homepage stylesheet is `css/main.css`.
-- No automated test suite or build pipeline is currently documented.
+No automated test suite or build pipeline is currently configured. Manually test all pages and interactions in desktop and mobile browsers before release.
 
 ## Reporting a new issue
 Include the page, browser/device, steps to reproduce, expected result, actual result and (if relevant) a screenshot or console error. Mark an issue resolved only after testing the fix.
-
-## Current implementation status
-The earlier placeholder-page issues are no longer an accurate description of the repository: About, Feed, Profile and Sign Up pages now contain frontend content, and Privacy/Terms draft pages have been added.
-
-| ID | Item | Current status |
-|---|---|---|
-| PC-008 | Waitlist page has no connected submission endpoint or storage | Open / integration required |
-| PC-009 | Feed and Profile previews are illustrative, not live features | Planned |
-| PC-010 | Authentication, persistent profiles, posting and conversations are not implemented | Planned |
-| PC-011 | Privacy and Terms pages are drafts requiring review | Review required |
-| PC-012 | Responsive layout, keyboard navigation, scroll-state navigation and reduced-motion behaviour need manual browser testing | Needs testing |
-
-Do not claim the waitlist collects email addresses or that the student community is operational until the relevant services exist and have been tested.
