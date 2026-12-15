@@ -1,5 +1,34 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Explore the planned Pixel Connect academic feed through illustrative student conversation previews."><meta name="theme-color" content="#f7f7f5"><link rel="icon" type="image/png" href="../assets/logos/pixelconnectlogo.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../css/main.css"><title>Student Feed | Pixel Connect</title><script src="../js/app.js" defer></script><script src="../js/feed.js" defer></script></head><body class="pc-feed-only-page">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Connect with students, share ideas and join campus conversations on Pixel Connect.">
+<meta name="theme-color" content="#F4EDE0">
+<link rel="icon" type="image/png" href="../assets/logos/pixelconnectlogo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+<title>Student Feed | Pixel Connect</title>
+<script src="../js/app.js" defer></script>
+<script src="../js/feed.js" defer></script>
+</head>
+<body class="pc-feed-only-page">
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="../index.html"><img src="../assets/logos/pixelconnectlogo.png" alt="" width="48" height="48"><span class="brand-name">Pixel Connect</span></a>
+    <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true"></span></button>
+    <ul class="nav-links" id="primary-navigation">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="feed.html" aria-current="page">Feed</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a class="nav-signup" href="signup.html">Sign Up</a></li>
+    </ul>
+  </nav>
+</header>
 <main class="pc-feed-only-main">
 <section class="product-section pc-feed-app" id="page-content" aria-labelledby="feed-app-title">
 <div class="pc-x-shell">
@@ -34,5 +63,15 @@
 <aside class="pc-x-right" aria-label="Explore Pixel Connect">
 <label class="pc-x-search" for="feed-search"><span aria-hidden="true">⌕</span><input id="feed-search" type="search" placeholder="Search Pixel Connect"></label>
 <section class="pc-x-panel"><p class="pc-feed-kicker">YOUR COMMUNITY</p><h2>Find your people.</h2><p>Connect around the subjects, projects and ideas you care about.</p><a href="signup.html">Create your profile →</a></section>
+<section class="pc-x-panel pc-x-trends"><p class="pc-feed-kicker">WHAT’S HAPPENING</p><h2>Campus topics</h2>
+<a href="#" data-trend="Exam preparation"><span>STUDY TALK</span><strong>Exam preparation</strong><small>Revision, notes and study groups</small></a>
+<a href="#" data-trend="Projects"><span>BUILD TOGETHER</span><strong>Student projects</strong><small>Ideas, feedback and collaboration</small></a>
+<a href="#" data-trend="Questions"><span>ASK THE COMMUNITY</span><strong>Questions worth asking</strong><small>Learn something new today</small></a>
+</section>
+<section class="pc-x-panel pc-x-about"><p>Pixel Connect is an independent student project in development.</p><a href="about.html">About this project</a></section>
+</aside>
+</div>
+</section>
 </main>
-</body></html>
+</body>
+</html>
