@@ -1,53 +1,46 @@
 # Architecture and Product Decisions
 
-This log captures decisions that are visible in the current codebase. Add new entries when a meaningful project decision is made.
+This log records decisions reflected in the current repository.
 
-## DEC-001 — Use a simple HTML/CSS/JavaScript frontend
+## DEC-001 — Use a lightweight HTML/CSS/JavaScript frontend
 **Status:** Accepted  
-**Context:** The repository is currently structured as a lightweight static website.  
-**Decision:** Keep the current implementation in standard HTML, CSS and JavaScript unless a future requirement justifies introducing a framework.  
-**Consequences:** No package manager or build step is currently required for the homepage.
+Keep the prototype in standard HTML, CSS and vanilla JavaScript until a requirement justifies a framework. No build step is currently required.
 
-## DEC-002 — Keep homepage CSS in a dedicated stylesheet
+## DEC-002 — Maintain shared styles in a stylesheet
 **Status:** Accepted  
-**Context:** Inline CSS made the homepage harder to maintain.  
-**Decision:** Store homepage styles in `css/main.css` and link it from `index.html`.  
-**Consequences:** Future homepage styling should be maintained in the stylesheet rather than added as an inline style block.
+Use `css/main.css` for the shared visual system and page-specific styling.
 
-## DEC-003 — Use a full-screen campus video hero
+## DEC-003 — Use campus video and photography
 **Status:** Accepted  
-**Context:** The homepage should make a strong first impression and introduce the student-focused purpose.  
-**Decision:** Use the local campus video as a full-viewport background with a dark overlay and foreground text.  
-**Consequences:** Video performance, mobile data usage and a fallback experience should be reviewed.
+Use local campus and student-life media to establish the project's campus identity. Review media rights and loading performance before public release.
 
-## DEC-004 — Provide two homepage calls to action
+## DEC-004 — Keep a consistent brand palette
 **Status:** Accepted  
-**Decision:** The hero provides Learn More and Sign Up links to `pages/about.html` and `pages/signup.html`, respectively.  
-**Consequence:** Those destination pages must be implemented before the links are considered complete.
+Use cream `#F4EDE0`, navy `#14213D` and coral `#FF6B5B).
+
+## DEC-005 — Shared responsive navigation
+**Status:** Accepted  
+Use the same navigation system across the public pages, including a mobile menu and scroll-responsive styling.
+
+## DEC-006 — Registration is a local prototype only
+**Status:** Accepted  
+The registration form validates profile fields and saves a demo profile in browser local storage. It does not save the password or create a secure account. Do not describe it as production authentication.
+
+## DEC-007 — Profile and dashboard read local demo state
+**Status:** Accepted  
+The Profile page reads the locally saved demo profile. The Dashboard uses browser-side timer and checklist behaviour; checklist state is saved locally.
+
+## DEC-008 — Feed content remains illustrative
+**Status:** Accepted  
+Feed sample posts and topic categories demonstrate a proposed experience. Posting, comments and conversations are not connected to a backend.
+
+## DEC-009 — Privacy and Terms remain drafts
+**Status:** Accepted  
+Review policy content and implement appropriate data practices before collecting real student information.
 
 ## Pending decisions
 - Backend and database technology.
 - Authentication and institutional verification approach.
-- Data privacy, moderation and retention rules.
-- Final brand colour palette and design tokens.
-- Hosting and deployment strategy.
-
-## DEC-005 — Adopt the cream, navy and coral palette
-**Status:** Accepted  
-**Decision:** Use cream `#F4EDE0` as the main canvas, navy `#14213D` as the structural colour and coral `#FF6B5B` as the accent.  
-**Consequences:** Maintain readable contrast across text, buttons and surfaces.
-
-## DEC-006 — Use scroll-responsive navigation
-**Status:** Accepted  
-**Decision:** The navigation is light near the top of the page and switches to navy with cream links and a cream Sign Up action after scrolling. The active Home link remains transparent rather than receiving a filled navy background.  
-**Consequences:** The state is controlled by `js/app.js` and styled in `css/main.css`; mobile behaviour must remain usable.
-
-## DEC-007 — Identify product previews as concepts
-**Status:** Accepted  
-**Decision:** Feed and Profile previews and the proposed student journey must be labelled or described as upcoming concepts.  
-**Consequences:** Public copy must not imply that accounts, posting or conversations are currently live.
-
-## DEC-008 — Do not imply waitlist collection is active
-**Status:** Accepted  
-**Decision:** The waitlist interface must not be represented as collecting information until a real endpoint and appropriate privacy process are configured.  
-**Consequences:** The current waitlist experience is a frontend preview only.
+- Moderation, reporting, retention and account deletion.
+- Hosting, deployment and monitoring.
+- Accessibility and performance acceptance criteria.
