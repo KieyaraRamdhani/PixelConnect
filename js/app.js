@@ -68,6 +68,16 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
+    // Duplicate the social cards to create a seamless, automatic marquee.
+    const socialsTrack = document.querySelector(".socials-track");
+    const socialsGroup = socialsTrack?.querySelector(".socials-group");
+    if (socialsTrack && socialsGroup && !reduceMotion.matches) {
+        const duplicateGroup = socialsGroup.cloneNode(true);
+        duplicateGroup.setAttribute("aria-hidden", "true");
+        duplicateGroup.querySelectorAll(".reveal").forEach((item) => item.classList.remove("reveal", "is-visible"));
+        socialsTrack.appendChild(duplicateGroup);
+    }
+
     // Add a lightweight reading-progress line and restrained hero parallax.
     const progressBar = document.querySelector(".scroll-progress");
     const updateScrollEffects = () => {
