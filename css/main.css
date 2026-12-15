@@ -2157,7 +2157,7 @@ button:focus-visible {
     gap: 0;
     padding: 0;
     overflow: visible;
-    animation: socials-marquee 42s linear infinite;
+    animation: socials-marquee 24s linear infinite;
     will-change: transform;
 }
 .socials-group {
@@ -2179,7 +2179,7 @@ button:focus-visible {
     to { transform: translateX(-50%); }
 }
 @media (max-width: 700px) {
-    .socials-track { animation-duration: 34s; }
+    .socials-track { animation-duration: 18s; }
     .socials-group { gap: 1rem; padding-right: 1rem; }
     .socials-track .social-card { flex-basis: min(82vw, 330px); }
 }
