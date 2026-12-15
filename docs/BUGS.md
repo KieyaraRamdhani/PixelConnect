@@ -21,3 +21,16 @@ This file records verified gaps in the current repository. It is not a claim tha
 
 ## Reporting a new issue
 Include the page, browser/device, steps to reproduce, expected result, actual result and (if relevant) a screenshot or console error. Mark an issue resolved only after testing the fix.
+
+## Current implementation status
+The earlier placeholder-page issues are no longer an accurate description of the repository: About, Feed, Profile and Sign Up pages now contain frontend content, and Privacy/Terms draft pages have been added.
+
+| ID | Item | Current status |
+|---|---|---|
+| PC-008 | Waitlist page has no connected submission endpoint or storage | Open / integration required |
+| PC-009 | Feed and Profile previews are illustrative, not live features | Planned |
+| PC-010 | Authentication, persistent profiles, posting and conversations are not implemented | Planned |
+| PC-011 | Privacy and Terms pages are drafts requiring review | Review required |
+| PC-012 | Responsive layout, keyboard navigation, scroll-state navigation and reduced-motion behaviour need manual browser testing | Needs testing |
+
+Do not claim the waitlist collects email addresses or that the student community is operational until the relevant services exist and have been tested.
