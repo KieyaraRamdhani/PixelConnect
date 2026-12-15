@@ -2300,3 +2300,97 @@ button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
     .logo-3d-canvas { transition: none; }
 }
+
+
+/* =========================================================
+   REACHING HANDS — marble sculpture with centered message
+   ========================================================= */
+.hands-section {
+    display: block;
+    padding: clamp(3rem, 7vw, 6rem) max(1rem, calc((100% - 1320px) / 2));
+    background: var(--pc-cream);
+}
+.hands-stage {
+    position: relative;
+    min-height: clamp(390px, 48vw, 620px);
+    overflow: hidden;
+    border-radius: 30px;
+    isolation: isolate;
+    background:
+        radial-gradient(ellipse at 50% 48%, rgba(255,255,255,.98) 0%, rgba(244,237,224,.92) 40%, rgba(219,232,241,.82) 100%);
+}
+.hands-stage::before,
+.hands-stage::after {
+    position: absolute;
+    z-index: -1;
+    top: 50%;
+    width: 38%;
+    height: 1px;
+    content: "";
+    background: linear-gradient(90deg, transparent, rgba(20,33,61,.12), transparent);
+}
+.hands-stage::before { left: 0; }
+.hands-stage::after { right: 0; }
+.hands-stage .logo-3d-canvas {
+    z-index: 1;
+    opacity: 0;
+    transition: opacity .7s ease;
+}
+.hands-stage.is-ready .logo-3d-canvas { opacity: 1; }
+.hands-copy {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    width: min(39%, 470px);
+    padding: 1.4rem 1.2rem;
+    text-align: center;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+.hands-copy .section-eyebrow {
+    margin: 0 0 .85rem;
+    color: #C65349;
+    font-size: .7rem;
+    font-weight: 800;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+}
+.hands-copy h2 {
+    margin: 0;
+    color: var(--pc-navy);
+    font-size: clamp(1.8rem, 4vw, 3.8rem);
+    font-weight: 900;
+    line-height: .98;
+    letter-spacing: -.065em;
+    text-wrap: balance;
+}
+.hands-copy h2 em {
+    display: block;
+    margin-top: .18em;
+    color: #C65349;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+}
+.hands-copy > p:last-child {
+    max-width: 390px;
+    margin: 1rem auto 0;
+    color: #34415A;
+    font-size: clamp(.82rem, 1.2vw, 1rem);
+    line-height: 1.65;
+}
+.hands-stage .logo-3d-caption {
+    z-index: 3;
+    bottom: 1.1rem;
+    left: 1.3rem;
+}
+@media (max-width: 700px) {
+    .hands-section { padding-inline: .75rem; }
+    .hands-stage { min-height: 520px; border-radius: 22px; }
+    .hands-copy { top: 50%; width: min(72%, 390px); padding: 1rem .6rem; }
+    .hands-copy h2 { font-size: clamp(1.9rem, 8vw, 3rem); }
+    .hands-copy > p:last-child { font-size: .82rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .hands-stage .logo-3d-canvas { transition: none; }
+}
