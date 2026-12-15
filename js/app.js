@@ -79,6 +79,11 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
+    // Keep gallery footage still when the visitor prefers reduced motion.
+    if (reduceMotion.matches) {
+        document.querySelectorAll(".campus-gallery-video video").forEach((video) => video.pause());
+    }
+
     // Campus photo wall: accessible previous/next controls for the horizontal carousel.
     document.querySelectorAll(".campus-gallery-section").forEach((section) => {
         const track = section.querySelector(".campus-gallery-track");
