@@ -2596,3 +2596,7 @@ main.home-style-page .campus-gallery-note{margin:1rem 0 0;color:#657087;font-siz
 @media(max-width:900px){.pc-signup-layout{grid-template-columns:1fr}.pc-signup-intro{position:static}.pc-preview-card{max-width:620px}}
 @media(max-width:700px){.pc-dashboard-grid{grid-template-columns:1fr}.pc-dashboard-top{align-items:start;flex-direction:column}.pc-dashboard-content{padding:3rem 1rem 5rem}}
 @media(max-width:600px){.pc-signup-hero,.pc-dashboard-hero{min-height:500px;padding:8rem 1.2rem 3rem}.pc-signup-layout{padding:3.5rem 1rem 4rem}.pc-form-grid{grid-template-columns:1fr}.pc-field-full{grid-column:auto}.pc-signup-panel{padding:1.2rem}.pc-signup-hero:before,.pc-dashboard-hero:before{right:-15rem;top:15%}}
+
+/* Feed topic filters introduced from the student-community reference project */
+.feed-category-tags{display:flex;flex-wrap:wrap;gap:.6rem;max-width:1000px;margin:0 auto 1.5rem}
+.feed-category-tags span{display:inline-flex;padding:.55rem .85rem;border:1px solid rgba(20,33,61,.16);border-radius:99px;background:#F4EDE0;color:#14213D;font-size:.72rem;font-weight:800}
