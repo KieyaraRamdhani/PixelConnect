@@ -2526,3 +2526,28 @@ main.home-style-page .profile-demo-button { border-radius:6px; background:#F4EDE
 @media(prefers-reduced-motion:reduce) {
   main.home-style-page .page-hero video { display:none; }
 }
+
+
+/* CAMPUS PHOTO WALL — shared across About, Feed and Profile */
+main.home-style-page .campus-gallery-section{padding:clamp(4rem,8vw,7rem) max(5vw,calc((100vw - 1240px)/2));background:#F4EDE0;color:#14213D;overflow:hidden}
+main.home-style-page .campus-gallery-heading{display:flex;align-items:end;justify-content:space-between;gap:2rem;margin:0 0 2rem}
+main.home-style-page .campus-gallery-heading>div:first-child{max-width:720px}
+main.home-style-page .campus-gallery-heading .section-eyebrow{margin:0 0 .8rem}
+main.home-style-page .campus-gallery-heading h2{margin:0 0 .8rem;font-size:clamp(2.1rem,5vw,4rem);line-height:1.04;letter-spacing:-.055em;color:#14213D}
+main.home-style-page .campus-gallery-heading h2 span{color:#FF6B5B}
+main.home-style-page .campus-gallery-heading p:not(.section-eyebrow){max-width:580px;margin:0;color:#596579;line-height:1.7}
+main.home-style-page .campus-gallery-controls{display:flex;gap:.65rem;flex-shrink:0}
+main.home-style-page .campus-gallery-controls button{width:48px;height:48px;border:1px solid rgba(20,33,61,.25);border-radius:50%;background:#fff;color:#14213D;font-size:1.35rem;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+main.home-style-page .campus-gallery-controls button:hover{background:#14213D;color:#fff;transform:translateY(-2px)}
+main.home-style-page .campus-gallery-track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,30%);gap:1rem;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:0 0 1rem;scrollbar-width:thin;scrollbar-color:#FF6B5B rgba(20,33,61,.12)}
+main.home-style-page .campus-gallery-card{position:relative;height:clamp(270px,34vw,430px);min-width:0;margin:0;overflow:hidden;border-radius:1rem;background:#14213D;scroll-snap-align:start}
+main.home-style-page .campus-gallery-card--wide{grid-column:span 1}
+main.home-style-page .campus-gallery-card img,main.home-style-page .campus-gallery-card video{width:100%;height:100%;display:block;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+main.home-style-page .campus-gallery-card:hover img,main.home-style-page .campus-gallery-card:hover video{transform:scale(1.06)}
+main.home-style-page .campus-gallery-card:after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(10,19,35,.82));pointer-events:none}
+main.home-style-page .campus-gallery-card figcaption{position:absolute;z-index:1;right:1.25rem;bottom:1.25rem;left:1.25rem;display:grid;gap:.4rem;color:#fff}
+main.home-style-page .campus-gallery-card figcaption span{font-size:.65rem;font-weight:800;letter-spacing:.14em;color:#FFB0A6}
+main.home-style-page .campus-gallery-card figcaption b{font-size:clamp(1.15rem,2vw,1.65rem);letter-spacing:-.035em}
+main.home-style-page .campus-gallery-note{margin:1rem 0 0;color:#657087;font-size:.78rem}
+@media(max-width:700px){main.home-style-page .campus-gallery-heading{align-items:start;flex-direction:column}.campus-gallery-controls{align-self:flex-end}main.home-style-page .campus-gallery-track{grid-auto-columns:82%}main.home-style-page .campus-gallery-card{height:340px}}
+@media(prefers-reduced-motion:reduce){main.home-style-page .campus-gallery-card img,main.home-style-page .campus-gallery-card video{transition:none}main.home-style-page .campus-gallery-track{scroll-behavior:auto}}
