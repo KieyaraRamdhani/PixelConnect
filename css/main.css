@@ -904,3 +904,109 @@ body,
 }
 .form-panel button:hover { background: var(--pc-navy); color: var(--pc-cream); }
 .form-note,.form-status { color: #39445A; }
+
+
+/* =========================================================
+   NAVY-LED BRAND BALANCE
+   Increase navy across the interface while keeping cream as
+   the main page canvas and coral as the focused accent.
+   ========================================================= */
+
+/* Make the floating navigation a strong navy brand element. */
+.site-nav {
+    border-color: rgba(244,237,224,.16);
+    background: rgba(20,33,61,.97);
+    color: var(--pc-cream);
+    box-shadow: 0 14px 38px rgba(14,25,47,.24);
+}
+.brand,
+.brand-name { color: var(--pc-cream); }
+.nav-links a { color: var(--pc-cream); }
+.nav-links a:hover,
+.nav-links a:focus-visible,
+.nav-links a[aria-current="page"] {
+    background: var(--pc-navy-soft);
+    color: var(--pc-cream);
+}
+.nav-links a.nav-signup {
+    background: var(--pc-coral);
+    color: var(--pc-navy);
+}
+.nav-links a.nav-signup:hover,
+.nav-links a.nav-signup:focus-visible {
+    background: var(--pc-cream);
+    color: var(--pc-navy);
+}
+.nav-links a:focus-visible,
+.menu-toggle:focus-visible,
+.brand:focus-visible {
+    outline-color: var(--pc-coral);
+}
+
+/* Give the feature area a navy foundation and cream typography. */
+.features-section {
+    background: var(--pc-navy);
+}
+.features-section .section-heading h2,
+.features-section .section-heading > p:not(.section-eyebrow) {
+    color: var(--pc-cream);
+}
+.features-section .section-eyebrow {
+    color: #F3B5AA;
+}
+.feature-card {
+    border-color: rgba(244,237,224,.18);
+    background: var(--pc-navy-soft);
+    color: var(--pc-cream);
+    box-shadow: 0 12px 28px rgba(5,12,26,.16);
+}
+.feature-card h3,
+.feature-card p,
+.feature-card .feature-number {
+    color: var(--pc-cream);
+}
+.feature-card .feature-number { opacity: .72; }
+.feature-card .status-badge {
+    background: var(--pc-coral);
+    color: var(--pc-navy);
+}
+.feature-note { color: #E6DCCB; }
+
+/* Use navy for the journey section to create another deliberate band. */
+.how-section {
+    background: var(--pc-navy);
+}
+.how-section .section-heading h2,
+.how-section .section-heading > p:not(.section-eyebrow) {
+    color: var(--pc-cream);
+}
+.how-section .section-eyebrow { color: #F3B5AA; }
+.step-card {
+    border: 1px solid rgba(244,237,224,.16);
+    border-top: 3px solid var(--pc-coral);
+    border-radius: .9rem;
+    background: var(--pc-navy-soft);
+}
+.step-card > span { color: #FFB0A5; }
+.step-card h3,
+.step-card p { color: var(--pc-cream); }
+
+/* Carry navy into product preview captions and page-level form actions. */
+.preview-card { border-color: rgba(20,33,61,.22); }
+.preview-caption { background: var(--pc-cream); }
+.preview-caption .status-badge {
+    background: var(--pc-coral);
+    color: var(--pc-navy);
+}
+.form-panel button { background: var(--pc-navy); color: var(--pc-cream); }
+.form-panel button:hover { background: var(--pc-coral); color: var(--pc-navy); }
+
+/* Keep the mobile navigation equally legible on its navy surface. */
+@media (max-width: 760px) {
+    .nav-links {
+        border-color: rgba(244,237,224,.16);
+        background: var(--pc-navy);
+    }
+    .nav-links a { color: var(--pc-cream); }
+    .nav-links a.nav-signup { color: var(--pc-navy); }
+}
