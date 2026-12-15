@@ -28,3 +28,10 @@ A visitor opens `index.html`. The browser loads the stylesheet and local media a
 
 ## 5. Future architecture direction
 When the product expands, separate presentation, client-side behaviour and any server-side services. Add authentication and persistent storage only after selecting and documenting appropriate providers, data rules and security requirements. Do not treat planned features as implemented until they exist and have been tested.
+
+## Current website architecture (December 2026)
+The public website now includes a homepage with campus-video hero, introductory and community sections, illustrative Feed and Profile previews, feature cards, a three-step journey section and calls to action. Supporting pages include About, Feed, Profile, Sign Up, Privacy and Terms. Shared navigation is present across the public pages.
+
+The navigation is light near the top of the page and switches to navy after scrolling, with cream navigation text and a cream Sign Up action. The active Home link intentionally has no filled navy button background. The How It Works section uses a cream surface, navy text and coral accents. The palette is cream `#F4EDE0`, navy `#14213D` and coral `#FF6B5B`.
+
+`js/app.js` handles the mobile navigation, scroll-state class and presentation behaviours such as reduced-motion handling and reveal effects. The Feed/Profile previews are visual concepts only. Authentication, persistent profiles, posts, conversations and waitlist storage are not implemented.
