@@ -1010,3 +1010,80 @@ body,
     .nav-links a { color: var(--pc-cream); }
     .nav-links a.nav-signup { color: var(--pc-navy); }
 }
+
+
+/* =========================================================
+   TYPOGRAPHY SIZE REFINEMENT
+   Slightly increase body and supporting text for easier
+   reading while preserving the existing editorial hierarchy.
+   ========================================================= */
+body {
+    font-size: 17px;
+    line-height: 1.65;
+}
+.nav-links a {
+    font-size: 1rem;
+}
+.brand-name {
+    font-size: 1.2rem;
+}
+.hero p {
+    font-size: clamp(1.1rem, 2.3vw, 1.5rem);
+    line-height: 1.75;
+}
+.hero-eyebrow,
+.section-eyebrow,
+.page-eyebrow {
+    font-size: .85rem;
+}
+.section-copy > p:not(.section-eyebrow),
+.section-heading > p:not(.section-eyebrow),
+.page-main p {
+    font-size: 1.15rem;
+    line-height: 1.85;
+}
+.feature-card p,
+.step-card p,
+.preview-caption p {
+    font-size: 1.02rem;
+    line-height: 1.8;
+}
+.feature-card h3,
+.step-card h3 {
+    font-size: 1.45rem;
+}
+.feature-number,
+.step-card > span {
+    font-size: .88rem;
+}
+.feature-note,
+.preview-disclaimer,
+.form-note,
+.form-status {
+    font-size: .96rem;
+    line-height: 1.75;
+}
+.footer-links a,
+.footer-meta a,
+.site-footer p {
+    font-size: .98rem;
+}
+.site-footer small {
+    font-size: .85rem;
+}
+.form-panel label {
+    font-size: 1.02rem;
+}
+.form-panel input,
+.form-panel button {
+    font-size: 1.05rem;
+}
+@media (max-width: 600px) {
+    body { font-size: 16px; }
+    .hero p { font-size: 1.08rem; }
+    .section-copy > p:not(.section-eyebrow),
+    .section-heading > p:not(.section-eyebrow),
+    .page-main p {
+        font-size: 1.06rem;
+    }
+}
