@@ -2394,3 +2394,113 @@ button:focus-visible {
 @media (prefers-reduced-motion: reduce) {
     .hands-stage .logo-3d-canvas { transition: none; }
 }
+
+
+/* =========================================================
+   PIXEL CONNECT MASCOT — reusable GLB model presentation
+   ========================================================= */
+.mascot-section {
+    padding: clamp(3rem, 7vw, 6rem) max(1rem, calc((100% - 1320px) / 2));
+    background: var(--pc-cream);
+}
+.mascot-stage {
+    position: relative;
+    min-height: clamp(430px, 52vw, 660px);
+    overflow: hidden;
+    border: 1px solid rgba(20,33,61,.1);
+    border-radius: 30px;
+    isolation: isolate;
+    background:
+        radial-gradient(ellipse at 50% 44%, rgba(255,255,255,.98) 0%, rgba(244,237,224,.94) 43%, rgba(219,232,241,.9) 100%);
+}
+.mascot-stage::before,
+.mascot-stage::after {
+    position: absolute;
+    z-index: -1;
+    width: min(34vw, 430px);
+    aspect-ratio: 1;
+    border: 1px solid rgba(20,33,61,.09);
+    border-radius: 50%;
+    content: "";
+    pointer-events: none;
+}
+.mascot-stage::before { top: 50%; left: 50%; transform: translate(-50%,-50%); }
+.mascot-stage::after { top: 50%; left: 50%; width: min(45vw, 570px); transform: translate(-50%,-50%); border-color: rgba(255,107,91,.12); }
+.mascot-canvas {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity .65s ease;
+}
+.mascot-stage.is-ready .mascot-canvas { opacity: 1; }
+.mascot-copy {
+    position: absolute;
+    z-index: 2;
+    right: clamp(1.2rem, 5vw, 4rem);
+    bottom: clamp(1.5rem, 4vw, 3rem);
+    left: clamp(1.2rem, 5vw, 4rem);
+    max-width: 560px;
+    margin-inline: auto;
+    padding: 1rem 1.4rem;
+    border: 1px solid rgba(244,237,224,.7);
+    border-radius: 18px;
+    background: rgba(244,237,224,.82);
+    text-align: center;
+    backdrop-filter: blur(12px);
+    pointer-events: none;
+}
+.mascot-copy .section-eyebrow {
+    margin: 0 0 .7rem;
+    color: #C65349;
+    font-size: .7rem;
+    font-weight: 800;
+    letter-spacing: .17em;
+    text-transform: uppercase;
+}
+.mascot-copy h2 {
+    margin: 0;
+    color: var(--pc-navy);
+    font-size: clamp(1.8rem, 4vw, 3.4rem);
+    font-weight: 900;
+    line-height: .98;
+    letter-spacing: -.065em;
+    text-wrap: balance;
+}
+.mascot-copy h2 em {
+    color: #C65349;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+}
+.mascot-copy > p:last-child {
+    max-width: 470px;
+    margin: .8rem auto 0;
+    color: #34415A;
+    font-size: .94rem;
+    line-height: 1.65;
+}
+.mascot-caption {
+    position: absolute;
+    z-index: 3;
+    top: 1.25rem;
+    left: 1.4rem;
+    color: #465875;
+    font-size: .65rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+}
+@media (max-width: 700px) {
+    .mascot-section { padding-inline: .75rem; }
+    .mascot-stage { min-height: 520px; border-radius: 22px; }
+    .mascot-stage::before { width: 62vw; }
+    .mascot-stage::after { width: 78vw; }
+    .mascot-copy { right: 1rem; bottom: 1.2rem; left: 1rem; padding: .9rem; }
+    .mascot-copy h2 { font-size: clamp(1.8rem, 8vw, 2.8rem); }
+    .mascot-copy > p:last-child { font-size: .82rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .mascot-canvas { transition: none; }
+}
