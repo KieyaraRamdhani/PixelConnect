@@ -22,3 +22,16 @@ This document summarises notable project changes. It is a human-maintained overv
 - Added project architecture, limitations, constraints, decisions, dependencies, flow, roadmap and maintenance documentation.
 
 For exact file-level changes and timestamps, use the repository's Git commit history.
+
+## Current website updates
+- Added shared responsive navigation and a mobile menu.
+- Added a scroll-responsive navigation state: cream near the top, navy with cream links and a cream Sign Up action after scrolling.
+- Established the brand palette: cream `#F4EDE0`, navy `#14213D` and coral `#FF6B5B`.
+- Increased typography sizes and adjusted line spacing for readability.
+- Added illustrative Academic Feed and Student Profile previews, marked Coming Soon.
+- Added the proposed three-step journey: Sign up → Build your profile → Join conversations.
+- Refined the How It Works section spacing and responsive layout. It uses a cream background, navy text and coral accents.
+- Added reduced-motion handling, scroll reveal effects and Privacy/Terms draft pages.
+
+## Current product limitations
+The website is a static frontend. The Feed and Profile are illustrative mockups; student accounts, authentication, persistent profiles, posts, conversations and waitlist storage are not implemented. The waitlist page does not transmit or store email addresses. Privacy and Terms drafts require review before collecting personal information.
