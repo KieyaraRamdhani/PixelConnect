@@ -1087,3 +1087,65 @@ body {
         font-size: 1.06rem;
     }
 }
+
+
+/* Scroll-state navigation: light at the top, navy with cream controls on scroll. */
+.site-nav {
+    background: rgba(244,237,224,.97);
+    color: var(--pc-navy);
+    border-color: rgba(20,33,61,.12);
+    transition: background-color .28s ease, color .28s ease, box-shadow .28s ease, border-color .28s ease;
+}
+.site-nav .brand,
+.site-nav .brand-name,
+.site-nav .nav-links a {
+    color: var(--pc-navy);
+    transition: background-color .25s ease, color .25s ease;
+}
+.site-nav .nav-links a.nav-signup {
+    background: var(--pc-navy);
+    color: var(--pc-cream);
+}
+.site-nav.is-scrolled {
+    background: rgba(20,33,61,.98);
+    border-color: rgba(244,237,224,.2);
+    color: var(--pc-cream);
+    box-shadow: 0 14px 38px rgba(14,25,47,.3);
+}
+.site-nav.is-scrolled .brand,
+.site-nav.is-scrolled .brand-name,
+.site-nav.is-scrolled .nav-links a {
+    color: var(--pc-cream);
+}
+.site-nav.is-scrolled .nav-links a:hover,
+.site-nav.is-scrolled .nav-links a:focus-visible,
+.site-nav.is-scrolled .nav-links a[aria-current="page"] {
+    background: var(--pc-navy-soft);
+    color: var(--pc-cream);
+}
+.site-nav.is-scrolled .nav-links a.nav-signup {
+    background: var(--pc-cream);
+    color: var(--pc-navy);
+}
+.site-nav.is-scrolled .nav-links a.nav-signup:hover,
+.site-nav.is-scrolled .nav-links a.nav-signup:focus-visible {
+    background: var(--pc-coral);
+    color: var(--pc-navy);
+}
+@media (max-width: 760px) {
+    .site-nav.is-scrolled .nav-links {
+        background: var(--pc-navy);
+        border-color: rgba(244,237,224,.2);
+    }
+    .site-nav.is-scrolled .nav-links a { color: var(--pc-cream); }
+    .site-nav.is-scrolled .nav-links a.nav-signup {
+        background: var(--pc-cream);
+        color: var(--pc-navy);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .site-nav,
+    .site-nav .brand,
+    .site-nav .brand-name,
+    .site-nav .nav-links a { transition: none; }
+}
