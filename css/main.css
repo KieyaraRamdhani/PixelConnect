@@ -1405,3 +1405,63 @@ body {
         padding: 1.5rem;
     }
 }
+
+
+/* Pixel Connect logo placements across key website sections. */
+.section-brand-lockup,
+.page-brand-lockup {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    margin-bottom: 1rem;
+}
+.section-brand-lockup img,
+.page-brand-lockup img {
+    display: block;
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    flex: 0 0 auto;
+}
+.section-brand-lockup .section-eyebrow,
+.page-brand-lockup .page-eyebrow {
+    margin: 0;
+}
+.page-brand-lockup img {
+    width: 52px;
+    height: 52px;
+}
+.footer-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: .8rem;
+    color: var(--pc-cream);
+    font-size: 1.35rem;
+    font-weight: 800;
+    text-decoration: none;
+}
+.footer-brand img {
+    display: block;
+    width: 46px;
+    height: 46px;
+    object-fit: contain;
+}
+.mock-brand-mark {
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 9px;
+    background: var(--pc-blue);
+}
+.mock-brand-mark img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+@media (max-width: 600px) {
+    .section-brand-lockup { gap: .6rem; }
+    .section-brand-lockup img { width: 32px; height: 32px; }
+    .page-brand-lockup img { width: 44px; height: 44px; }
+}
