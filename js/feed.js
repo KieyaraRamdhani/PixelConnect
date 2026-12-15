@@ -20,7 +20,10 @@ document.addEventListener("DOMContentLoaded", () => {
   let posts = safeRead();
   const user = (() => { try { return JSON.parse(localStorage.getItem(USER_KEY) || "null"); } catch (_) { return null; } })();
   const authorName = user && user.fullName ? user.fullName : "Guest student";
+  const composerAvatar = document.getElementById("feed-composer-avatar");
+  if (composerAvatar) composerAvatar.textContent = authorName.split(/\\s+/).map((part) => part[0] || "").slice(0,2).join("").toUpperCase();
   let activeFilter = "All";
+  let sortMode = "for-you";
   const search = document.getElementById("feed-search");
   const status = document.getElementById("feed-form-status");
   const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
@@ -41,7 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
       list.append(empty);
       return;
     }
-    visible.slice().sort((a,b) => new Date(b.createdAt)-new Date(a.createdAt)).forEach((post) => {
+    visible.slice().sort((a,b) => sortMode === "for-you" ? Number(b.likes||0)-Number(a.likes||0) || new Date(b.createdAt)-new Date(a.createdAt) : new Date(b.createdAt)-new Date(a.createdAt)).forEach((post) => {
       const card = document.createElement("article");
       card.className = "pc-feed-card";
       const comments = Array.isArray(post.comments) ? post.comments : [];
@@ -56,8 +59,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const title = document.getElementById("feed-post-title").value.trim();
     const body = document.getElementById("feed-post-body").value.trim();
     const category = document.getElementById("feed-post-category").value;
-    if (title.length < 4 || body.length < 8) { status.textContent = "Add a title of at least 4 characters and a post of at least 8 characters."; return; }
-    posts.push({id:"post-"+Date.now()+"-"+Math.random().toString(36).slice(2,8),title,body,category,author:authorName,createdAt:new Date().toISOString(),likes:0,liked:false,comments:[],sample:false});
+    if (body.length < 8) { status.textContent = "Write at least 8 characters before posting."; return; }
+    const finalTitle = title || body.split(/[.!?\\n]/)[0].slice(0,80) || "A student update";
+    posts.push({id:"post-"+Date.now()+"-"+Math.random().toString(36).slice(2,8),title:finalTitle,body,category,author:authorName,createdAt:new Date().toISOString(),likes:0,liked:false,comments:[],sample:false});
     save(); form.reset(); document.getElementById("feed-character-count").textContent = "0 / 1000";
     status.textContent = "Your post has been added to this browser's feed.";
     activeFilter = "All";
@@ -71,6 +75,17 @@ document.addEventListener("DOMContentLoaded", () => {
     render();
   }));
   search.addEventListener("input", render);
+  document.querySelectorAll("[data-feed-sort]").forEach((button) => button.addEventListener("click", () => {
+    sortMode = button.dataset.feedSort;
+    document.querySelectorAll("[data-feed-sort]").forEach((tab) => { const active = tab === button; tab.classList.toggle("is-active", active); tab.setAttribute("aria-selected", String(active)); });
+    render();
+  }));
+  document.querySelectorAll("[data-trend]").forEach((link) => link.addEventListener("click", (event) => {
+    event.preventDefault(); activeFilter = link.dataset.trend;
+    document.querySelectorAll("[data-feed-filter]").forEach((button) => button.classList.toggle("is-active", button.dataset.feedFilter === activeFilter));
+    render();
+    document.getElementById("feed-post-list").scrollIntoView({behavior:"smooth",block:"start"});
+  }));
   list.addEventListener("click", (event) => {
     const like = event.target.closest("[data-like]");
     const remove = event.target.closest("[data-delete]");
