@@ -59,6 +59,34 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             });
         }, { threshold: 0.12 });
-        revealItems.forEach((item) => revealObserver.observe(item));
+        // Stagger sibling cards slightly for a more editorial, flowing entrance.
+        revealItems.forEach((item, index) => {
+            const siblings = item.parentElement ? Array.from(item.parentElement.children).filter((child) => child.classList.contains("reveal")) : [];
+            const siblingIndex = siblings.indexOf(item);
+            item.style.setProperty("--reveal-delay", `${Math.max(0, siblingIndex) * 110}ms`);
+            revealObserver.observe(item);
+        });
     }
+
+    // Add a lightweight reading-progress line and restrained hero parallax.
+    const progressBar = document.querySelector(".scroll-progress");
+    const updateScrollEffects = () => {
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+        if (progressBar) progressBar.style.transform = `scaleX(${progress / 100})`;
+        if (heroVideo && !reduceMotion.matches && window.scrollY < window.innerHeight) {
+            heroVideo.style.setProperty("--hero-scroll", `${window.scrollY * 0.16}px`);
+        }
+    };
+    updateScrollEffects();
+    window.addEventListener("scroll", updateScrollEffects, { passive: true });
+
+    // Respect reduced-motion changes made while the page is open.
+    reduceMotion.addEventListener?.("change", (event) => {
+        if (heroVideo && event.matches) {
+            heroVideo.pause();
+            heroVideo.removeAttribute("autoplay");
+            heroVideo.style.removeProperty("--hero-scroll");
+        }
+    });
 });
