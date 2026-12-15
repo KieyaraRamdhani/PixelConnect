@@ -2141,3 +2141,58 @@ button:focus-visible {
     .social-card:hover { transition: none; transform: none !important; }
     .socials-track { scroll-behavior: auto; }
 }
+
+
+/* Automatic, seamless social-card marquee replaces manual horizontal scrolling. */
+.socials-marquee {
+    width: 100%;
+    overflow: hidden;
+    padding: 1rem 0 2.5rem;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent);
+}
+.socials-track {
+    display: flex;
+    width: max-content;
+    gap: 0;
+    padding: 0;
+    overflow: visible;
+    animation: socials-marquee 42s linear infinite;
+    will-change: transform;
+}
+.socials-group {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: stretch;
+    gap: clamp(1rem, 2vw, 1.6rem);
+    padding-right: clamp(1rem, 2vw, 1.6rem);
+}
+.socials-track:hover,
+.socials-track:focus-within {
+    animation-play-state: paused;
+}
+.socials-track .social-card {
+    flex: 0 0 clamp(260px, 29vw, 365px);
+}
+@keyframes socials-marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+@media (max-width: 700px) {
+    .socials-track { animation-duration: 34s; }
+    .socials-group { gap: 1rem; padding-right: 1rem; }
+    .socials-track .social-card { flex-basis: min(82vw, 330px); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .socials-marquee {
+        overflow-x: auto;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+    .socials-track {
+        width: 100%;
+        animation: none;
+        overflow-x: auto;
+    }
+    .socials-group { padding-right: 1rem; }
+}
