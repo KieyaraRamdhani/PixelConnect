@@ -314,3 +314,289 @@ body {
     .hero { padding-top: 7rem; }
     .page-main { padding-top: 7.5rem; }
 }
+
+
+/* =========================================================
+   HOMEPAGE SCROLL CONTENT
+   These sections follow the full-screen hero and provide
+   visitors with more information about the Pixel Connect idea.
+   ========================================================= */
+
+/* Small introductory label used above key headings. */
+.hero-eyebrow,
+.section-eyebrow {
+    margin: 0 0 1rem;
+    font-size: .76rem;
+    font-weight: 700;
+    letter-spacing: .16em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+/* The hero eyebrow is lighter so it remains readable over video. */
+.hero-eyebrow {
+    color: rgba(255,255,255,.82);
+}
+
+/* Scroll cue is anchored near the bottom of the hero. */
+.scroll-cue {
+    position: absolute;
+    bottom: 1.75rem;
+    left: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .45rem;
+    color: #fff;
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-decoration: none;
+    transform: translateX(-50%);
+}
+
+/* Keep the arrow subtle but visible as a scroll hint. */
+.scroll-cue-arrow {
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+/* Shared spacing and width for homepage content sections. */
+.content-section {
+    width: min(1180px, calc(100% - 3rem));
+    margin: 0 auto;
+    padding: 7rem 0;
+}
+
+/* Intro and community layouts place copy beside a supporting image. */
+.intro-section,
+.community-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: clamp(2rem, 6vw, 5.5rem);
+}
+
+/* Main content headings use a strong editorial scale. */
+.section-copy h2,
+.section-heading h2,
+.closing-section h2 {
+    margin: 0 0 1.25rem;
+    color: #171717;
+    font-size: clamp(2rem, 4.5vw, 3.7rem);
+    letter-spacing: -.045em;
+    line-height: 1.08;
+}
+
+/* Body copy uses a comfortable reading width and line height. */
+.section-copy > p:not(.section-eyebrow),
+.section-heading > p:not(.section-eyebrow) {
+    max-width: 620px;
+    color: #5b5b5b;
+    font-size: 1.05rem;
+    line-height: 1.85;
+}
+
+/* Eyebrow labels use the site's neutral editorial palette. */
+.section-eyebrow {
+    color: #777;
+}
+
+/* Image containers crop large images neatly without distorting them. */
+.intro-image,
+.community-image {
+    min-height: 360px;
+    overflow: hidden;
+    border-radius: 1.25rem;
+    background: #e7e7e4;
+}
+.intro-image img,
+.community-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+}
+
+/* Text links provide a quieter alternative to the main hero buttons. */
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    margin-top: 1rem;
+    color: #171717;
+    font-weight: 700;
+    text-decoration: none;
+}
+.text-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* Feature area uses a soft neutral background to separate content. */
+.features-section {
+    width: 100%;
+    max-width: none;
+    padding: 7rem max(1.5rem, calc((100% - 1180px) / 2));
+    background: #f4f4f1;
+}
+.section-heading {
+    max-width: 760px;
+    margin-bottom: 3rem;
+}
+.section-heading > p:not(.section-eyebrow) {
+    margin-bottom: 0;
+}
+
+/* Three-column feature cards explain the platform's intended areas. */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+.feature-card {
+    min-height: 250px;
+    padding: 2rem;
+    border: 1px solid #e2e2de;
+    border-radius: 1rem;
+    background: #fff;
+}
+.feature-number {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: #888;
+    font-size: .8rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+.feature-card h3 {
+    margin: 0 0 .8rem;
+    color: #171717;
+    font-size: 1.35rem;
+}
+.feature-card p {
+    margin: 0;
+    color: #666;
+    line-height: 1.75;
+}
+.feature-note {
+    margin: 1.5rem 0 0;
+    color: #777;
+    font-size: .85rem;
+}
+
+/* Reverse the image and text emphasis for visual rhythm. */
+.community-section {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+}
+
+/* Closing banner gives the visitor a clear next step. */
+.closing-section {
+    padding: 6rem 1.5rem;
+    background: #171717;
+    color: #fff;
+    text-align: center;
+}
+.closing-section .section-eyebrow {
+    color: rgba(255,255,255,.65);
+}
+.closing-section h2 {
+    max-width: 800px;
+    margin: 0 auto 2rem;
+    color: #fff;
+}
+.closing-section .hero-button {
+    border-color: #fff;
+}
+
+/* Footer contains secondary navigation and a short project statement. */
+.site-footer {
+    padding: 3rem 1.5rem;
+    background: #101010;
+    color: rgba(255,255,255,.72);
+    text-align: center;
+}
+.footer-brand {
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 750;
+    text-decoration: none;
+}
+.site-footer p {
+    margin: .75rem 0 1.5rem;
+    font-size: .92rem;
+}
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin-bottom: 1.75rem;
+}
+.footer-links a {
+    color: #fff;
+    font-size: .9rem;
+    text-decoration: none;
+}
+.footer-links a:hover {
+    text-decoration: underline;
+}
+.site-footer small {
+    color: rgba(255,255,255,.5);
+}
+
+/* Tablet layout stacks the editorial sections and feature cards. */
+@media (max-width: 800px) {
+    .content-section {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
+    .intro-section,
+    .community-section {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    .community-image {
+        order: 2;
+    }
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+    .feature-card {
+        min-height: auto;
+    }
+}
+
+/* Mobile spacing keeps the longer homepage comfortable to browse. */
+@media (max-width: 600px) {
+    .content-section {
+        width: calc(100% - 2rem);
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+    .features-section {
+        width: 100%;
+        padding: 4rem 1rem;
+    }
+    .intro-image,
+    .community-image,
+    .intro-image img,
+    .community-image img {
+        min-height: 250px;
+    }
+    .scroll-cue {
+        bottom: 1rem;
+    }
+    .closing-section {
+        padding: 4rem 1rem;
+    }
+}
+
+/* Respect visitors who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+    .scroll-cue,
+    .text-link {
+        transition: none;
+    }
+}
