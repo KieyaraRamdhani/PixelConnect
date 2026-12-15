@@ -1149,3 +1149,90 @@ body {
     .site-nav .brand-name,
     .site-nav .nav-links a { transition: none; }
 }
+
+
+/* =========================================================
+   HOW-IT-WORKS SECTION LAYOUT FIX
+   Give the heading and three steps enough room to breathe,
+   and prevent grid children from squeezing their content.
+   ========================================================= */
+.how-section {
+    display: block;
+    width: 100%;
+    max-width: none;
+    padding: clamp(4.5rem, 8vw, 7rem) max(1.5rem, calc((100% - 1180px) / 2));
+}
+.how-section > .section-heading {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 3rem;
+}
+.how-section .section-heading h2 {
+    max-width: 850px;
+    margin: 0;
+    font-size: clamp(2.1rem, 4.2vw, 3.5rem);
+    line-height: 1.18;
+    letter-spacing: -.025em;
+    overflow-wrap: normal;
+    word-break: normal;
+    text-wrap: balance;
+}
+.how-section .section-eyebrow {
+    margin-bottom: 1.1rem;
+}
+.how-section .steps-grid {
+    display: grid;
+    width: 100%;
+    max-width: 1180px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: clamp(1rem, 2.2vw, 1.5rem);
+    margin: 0 auto;
+    padding: 0;
+}
+.how-section .step-card {
+    min-width: 0;
+    min-height: 230px;
+    padding: clamp(1.4rem, 2.5vw, 2rem);
+    overflow-wrap: break-word;
+}
+.how-section .step-card h3 {
+    margin: 1.35rem 0 .75rem;
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    line-height: 1.3;
+}
+.how-section .step-card p {
+    max-width: 34ch;
+    font-size: 1rem;
+    line-height: 1.75;
+}
+.how-section > .preview-disclaimer {
+    width: 100%;
+    max-width: 850px;
+    margin: 2rem auto 0;
+    text-align: center;
+}
+@media (max-width: 900px) {
+    .how-section .steps-grid {
+        grid-template-columns: 1fr;
+        max-width: 680px;
+    }
+    .how-section .step-card {
+        min-height: 0;
+    }
+}
+@media (max-width: 600px) {
+    .how-section {
+        padding: 4rem 1rem;
+    }
+    .how-section > .section-heading {
+        margin-bottom: 2rem;
+    }
+    .how-section .section-heading h2 {
+        font-size: clamp(2rem, 8vw, 2.7rem);
+        line-height: 1.2;
+    }
+    .how-section .step-card {
+        padding: 1.4rem;
+    }
+}
