@@ -78,6 +78,22 @@ document.addEventListener("DOMContentLoaded", () => {
         socialsTrack.appendChild(duplicateGroup);
     }
 
+
+    // Campus photo wall: accessible previous/next controls for the horizontal carousel.
+    document.querySelectorAll(".campus-gallery-section").forEach((section) => {
+        const track = section.querySelector(".campus-gallery-track");
+        const previous = section.querySelector("[data-gallery-prev]");
+        const next = section.querySelector("[data-gallery-next]");
+        if (!track) return;
+        const moveGallery = (direction) => {
+            const card = track.querySelector(".campus-gallery-card");
+            const amount = card ? card.getBoundingClientRect().width + 16 : track.clientWidth * 0.8;
+            track.scrollBy({ left: direction * amount, behavior: reduceMotion.matches ? "auto" : "smooth" });
+        };
+        previous?.addEventListener("click", () => moveGallery(-1));
+        next?.addEventListener("click", () => moveGallery(1));
+    });
+
     // Add a lightweight reading-progress line and restrained hero parallax.
     const progressBar = document.querySelector(".scroll-progress");
     const updateScrollEffects = () => {
