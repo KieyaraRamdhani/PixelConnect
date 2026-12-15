@@ -79,3 +79,30 @@ See [docs/](docs/) for architecture, constraints, decisions, known issues, check
 ## Project credit
 
 Independent student project by the Pixel Connect project author. See the [GitHub repository](https://github.com/KieyaraRamdhani/PixelConnect).
+
+## Current website experience
+
+The public website now includes:
+- A responsive shared navigation with a mobile menu.
+- A scroll-responsive navigation bar: cream near the top, switching to navy with cream links and a cream Sign Up action when scrolling.
+- A campus-video hero, project introduction and community section.
+- Illustrative Academic Feed and Student Profile previews, clearly marked **Coming soon**.
+- Feature cards and a three-step overview: Sign up → Build your profile → Join conversations.
+- Privacy and Terms draft pages.
+- Scroll-reveal presentation effects and reduced-motion handling.
+
+## Brand palette
+
+| Colour | Hex | Use |
+|---|---|---|
+| Cream | `#F4EDE0` | Main page background and light surfaces |
+| Navy blue | `#14213D` | Navigation scroll state, headings and dark sections |
+| Coral | `#FF6B5B` | Buttons, highlights and accents |
+
+The How It Works section uses a cream background with navy typography and coral accents.
+
+## Important status clarification
+
+Pixel Connect is currently a static frontend website. The Feed and Profile are illustrative mockups, not live application features. Student registration, authentication, persistent profiles, posting and conversations are not implemented. The waitlist page is a frontend preview only and does not send or store email addresses. The Privacy and Terms pages are drafts that need review before any personal information is collected.
+
+See [docs/](docs/) for the updated architecture, decisions, limitations, roadmap and maintenance notes.
