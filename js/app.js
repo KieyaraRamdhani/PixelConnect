@@ -38,7 +38,8 @@ document.addEventListener("DOMContentLoaded", () => {
         updateNavOnScroll();
         window.addEventListener("scroll", updateNavOnScroll, { passive: true });
     }
-\n    // Avoid autoplaying the decorative hero video when reduced motion is requested.
+
+    // Avoid autoplaying the decorative hero video when reduced motion is requested.
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     const heroVideo = document.querySelector(".hero-video");
     if (heroVideo && reduceMotion.matches) {
