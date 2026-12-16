@@ -1,27 +1,29 @@
-# Dependencies
+# Dependencies and Browser Requirements
 
-## Runtime
-Pixel Connect currently has no third-party JavaScript/CSS packages, package manifest or build configuration. The site uses browser-native HTML, CSS and JavaScript.
+I have kept Pixel Connect lightweight. The current version does not depend on a JavaScript framework or a package installation step.
 
-## External resource
-- **Google Fonts / DM Sans:** loaded through a stylesheet link. System font fallbacks should remain available if the font service cannot be reached.
+## Project dependencies
+| Dependency | Use |
+|---|---|
+| HTML5 | Page structure and forms |
+| CSS3 | Layout, responsive styling and visual presentation |
+| Vanilla JavaScript | Navigation, validation, feed interactions and dashboard tools |
+| DM Sans / Google Fonts | Main interface typography |
+| Browser local storage | Demo profile, feed and checklist persistence |
 
-## Browser features used
-- DOM event listeners for navigation and forms.
-- `localStorage` for the local demo profile and dashboard checklist.
-- `IntersectionObserver` and `matchMedia` for presentation/reduced-motion behaviour where supported.
-- Native HTML video for local campus/student-life media.
+## Browser features
+The project uses DOM events, `localStorage`, `IntersectionObserver` and `matchMedia` for browser-side behaviour, as well as native HTML video for campus media.
 
 ## Local assets
-| Asset location | Purpose |
+| Location | Purpose |
 |---|---|
-| `assets/logos/pixelconnectlogo.png` | Brand logo |
+| `assets/logos/pixelconnectlogo.png` | Pixel Connect logo |
 | `assets/images/` | Campus, university, graduation and student-life photography |
 | `assets/video/` | Campus and student-life video |
 | `assets/techstacklogo/` | Technology-stack graphics |
 
-## Development
-A modern browser is sufficient to preview the static site. A local static server is recommended so relative paths work consistently.
+## Development setup
+A modern browser is enough to preview the static site. I recommend running a local static server from the repository root so relative paths work consistently.
 
-## Not currently configured
-There is no frontend framework, CSS framework, authentication SDK, database client, backend SDK, API integration or environment variable requirement. Select and document dependencies only when a concrete feature requires them.
+## Not currently included
+I have not configured a frontend framework, CSS framework, package manager, database client, authentication SDK, backend SDK, API integration or environment variables. I will only add dependencies when a feature requires them and I can explain why they are needed.
