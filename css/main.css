@@ -3535,3 +3535,43 @@ body.pc-feed-only-page {
   .pc-feed-only-page .site-header { top: 0; width: 100%; }
   .pc-feed-only-page .site-nav { border-radius: 0; }
 }
+
+
+/* Landscape brand lockup for the Feed / Home, Profile and Study Space navigation. */
+.pc-feed-only-main .pc-x-mark {
+  width: 100%;
+  height: auto;
+  min-height: 58px;
+  justify-content: flex-start;
+  gap: .7rem;
+  margin: 0 0 1.35rem;
+  padding: .45rem .65rem;
+  border-radius: 14px;
+  background: rgba(255,255,255,.72);
+  box-shadow: 0 5px 18px rgba(20,33,61,.07);
+  text-decoration: none;
+}
+.pc-feed-only-main .pc-x-mark img {
+  display: block;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+.pc-feed-only-main .pc-x-mark span {
+  color: #14213D;
+  font-size: .98rem;
+  font-weight: 800;
+  letter-spacing: -.04em;
+  white-space: nowrap;
+}
+.pc-feed-only-main .pc-x-mark:hover { transform: translateY(-2px); }
+@media (max-width: 1100px) {
+  .pc-feed-only-main .pc-x-mark {
+    width: 52px;
+    min-height: 52px;
+    justify-content: center;
+    padding: .35rem;
+  }
+  .pc-feed-only-main .pc-x-mark span { display: none; }
+}
