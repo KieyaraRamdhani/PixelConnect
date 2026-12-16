@@ -1,46 +1,56 @@
-# Architecture and Product Decisions
+# Project Decisions
 
-This log records decisions reflected in the current repository.
+I use this file to record the choices that shape Pixel Connect and why I made them.
 
-## DEC-001 — Use a lightweight HTML/CSS/JavaScript frontend
-**Status:** Accepted  
-Keep the prototype in standard HTML, CSS and vanilla JavaScript until a requirement justifies a framework. No build step is currently required.
+## DEC-001 — Start with HTML, CSS and vanilla JavaScript
+**Status:** Accepted
 
-## DEC-002 — Maintain shared styles in a stylesheet
-**Status:** Accepted  
-Use `css/main.css` for the shared visual system and page-specific styling.
+I chose a lightweight frontend so I could build and understand the core experience without adding a framework or build process too early.
 
-## DEC-003 — Use campus video and photography
-**Status:** Accepted  
-Use local campus and student-life media to establish the project's campus identity. Review media rights and loading performance before public release.
+## DEC-002 — Keep shared styling in CSS
+**Status:** Accepted
 
-## DEC-004 — Keep a consistent brand palette
-**Status:** Accepted  
-Use cream `#F4EDE0`, navy `#14213D` and coral `#FF6B5B).
+I keep the shared visual system and page-specific styling in the `css/` directory. This makes it easier to maintain a consistent look across pages.
 
-## DEC-005 — Shared responsive navigation
-**Status:** Accepted  
-Use the same navigation system across the public pages, including a mobile menu and scroll-responsive styling.
+## DEC-003 — Use campus photography and video
+**Status:** Accepted
 
-## DEC-006 — Registration is a local prototype only
-**Status:** Accepted  
-The registration form validates profile fields and saves a demo profile in browser local storage. It does not save the password or create a secure account. Do not describe it as production authentication.
+I use campus and student-life visuals to connect the project to its intended audience. I still need to confirm usage permissions and check loading performance before public release.
 
-## DEC-007 — Profile and dashboard read local demo state
-**Status:** Accepted  
-The Profile page reads the locally saved demo profile. The Dashboard uses browser-side timer and checklist behaviour; checklist state is saved locally.
+## DEC-004 — Keep a recognisable brand palette
+**Status:** Accepted
 
-## DEC-008 — Feed content remains illustrative
-**Status:** Accepted  
-Feed sample posts and topic categories demonstrate a proposed experience. Posting, comments and conversations are not connected to a backend.
+I use cream `#F4EDE0`, navy `#14213D` and coral `#FF6B5B` as the main Pixel Connect colours.
 
-## DEC-009 — Privacy and Terms remain drafts
-**Status:** Accepted  
-Review policy content and implement appropriate data practices before collecting real student information.
+## DEC-005 — Reuse the shared navigation
+**Status:** Accepted
 
-## Pending decisions
+I use a consistent navigation system across the main pages, with a mobile menu and scroll-responsive styling. Page-specific adjustments are fine where they improve usability.
+
+## DEC-006 — Keep registration as a local demo
+**Status:** Accepted
+
+The form validates profile information and saves demo profile fields in local storage. It does not save passwords or create real accounts. A proper authentication service is needed before registration can be treated as production functionality.
+
+## DEC-007 — Use local browser behaviour for the profile and study space
+**Status:** Accepted
+
+The Profile page reads locally saved demo information. The Dashboard provides a browser-based focus timer and a checklist whose state is saved locally.
+
+## DEC-008 — Make the Feed interactive but keep it local
+**Status:** Accepted
+
+I added local post creation, sorting, topic filters, search, reactions, comments and deletion for posts created by the current local demo profile. The data stays in the visitor's browser and is not shared with other users.
+
+## DEC-009 — Keep policy pages as drafts
+**Status:** Accepted
+
+The Privacy and Terms pages need proper review before real student information is collected.
+
+## Decisions still open
 - Backend and database technology.
-- Authentication and institutional verification approach.
-- Moderation, reporting, retention and account deletion.
-- Hosting, deployment and monitoring.
+- Authentication and institutional verification.
+- Moderation, reporting and abuse prevention.
+- Data retention, privacy controls and account deletion.
+- Hosting, monitoring and deployment approach.
 - Accessibility and performance acceptance criteria.
