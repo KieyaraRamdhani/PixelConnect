@@ -3026,3 +3026,74 @@ body.pc-feed-only-page {
         grid-template-columns: minmax(0, 1fr);
     }
 }
+
+
+/* Homepage community section: make the panel part of the page flow,
+   spanning the viewport instead of appearing as a floating card. */
+.community-section.content-section {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: clamp(4rem, 7vw, 7rem) clamp(1.5rem, 8vw, 8rem);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(2rem, 6vw, 6rem);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: #DBE8F1;
+}
+.community-section .community-image {
+    width: 100%;
+    min-width: 0;
+    min-height: clamp(320px, 38vw, 500px);
+    border-radius: 18px;
+    overflow: hidden;
+    background: #c7dce9;
+}
+.community-section .community-image img {
+    width: 100%;
+    height: clamp(320px, 38vw, 500px);
+    min-height: 0;
+    object-fit: cover;
+}
+.community-section > .section-copy {
+    width: 100%;
+    max-width: 620px;
+    justify-self: center;
+}
+.community-section .section-copy h2 {
+    max-width: 650px;
+}
+@media (min-width: 1500px) {
+    .community-section.content-section {
+        padding-right: max(8rem, calc((100vw - 1500px) / 2));
+        padding-left: max(8rem, calc((100vw - 1500px) / 2));
+    }
+}
+@media (max-width: 800px) {
+    .community-section.content-section {
+        grid-template-columns: 1fr;
+        padding: 4.5rem clamp(1.25rem, 5vw, 3rem);
+        gap: 2rem;
+    }
+    .community-section .community-image {
+        order: 0;
+        min-height: 360px;
+    }
+    .community-section .community-image img {
+        height: 360px;
+    }
+    .community-section > .section-copy {
+        justify-self: start;
+    }
+}
+@media (max-width: 600px) {
+    .community-section.content-section {
+        padding: 3.5rem 1rem;
+    }
+    .community-section .community-image,
+    .community-section .community-image img {
+        min-height: 280px;
+        height: 280px;
+    }
+}
