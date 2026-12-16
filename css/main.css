@@ -3575,3 +3575,23 @@ body.pc-feed-only-page {
   }
   .pc-feed-only-main .pc-x-mark span { display: none; }
 }
+
+
+/* Feed-only: remove the cream surfaces and use the cool blue / white palette. */
+.pc-feed-only-main .pc-x-left {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(108,145,184,.13), transparent 28%),
+    #edf3f8;
+}
+.pc-feed-only-main .pc-x-right {
+  background:
+    radial-gradient(circle at 95% 4%, rgba(108,145,184,.13), transparent 28%),
+    #f5f8fc;
+}
+.pc-feed-only-main .pc-feed-local-note {
+  background: #f5f8fc;
+}
+.pc-feed-only-main .pc-x-shell,
+.pc-feed-only-main .pc-x-timeline {
+  background-color: #fff;
+}
