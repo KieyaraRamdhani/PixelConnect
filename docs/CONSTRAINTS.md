@@ -1,40 +1,50 @@
 # Project Constraints
 
-## Confirmed technical constraints
-- The current frontend uses standard HTML, CSS and vanilla JavaScript.
-- No framework, package manager, build system or backend is configured.
-- Shared styling is maintained in `css/main.css`; scripts are stored in `js/`.
-- Local assets are referenced using repository-relative paths.
-- Native HTML video is used for campus and student-life media.
-- Demo registration/profile and dashboard checklist data use browser local storage.
+I keep these constraints documented so that the current prototype is not mistaken for a finished platform.
+
+## Technical constraints
+
+- I am using standard HTML, CSS and vanilla JavaScript.
+- There is no frontend framework, package manager, build system or backend configured.
+- Shared and page-specific styling is maintained in `css/`.
+- Browser-side scripts are maintained in `js/`.
+- Images, logos and videos are loaded from repository-relative paths.
+- The current demo profile, feed and checklist use browser local storage.
+- The site depends on normal browser features and a modern browser for the intended experience.
 
 ## Product constraints
-- The intended audience is students within an educational community.
-- The concept focuses on academic connection, shared interests and student life.
-- Student privacy, appropriate access controls and moderation will be essential before real accounts or user-generated content are introduced.
-- The repository does not define a verified institution access process or production data-protection workflow.
 
-## Current implementation constraints
-- Sign-up is a front-end demo. It validates form input and stores profile fields in the current browser only.
-- Password values are not stored. No real authentication or password service is connected.
-- Profile data does not sync across browsers or devices.
-- Dashboard timer and checklist operate locally; checklist state is stored in local storage.
-- Feed posts are illustrative; posting and conversations are not connected.
+- Pixel Connect is designed around students and an educational community.
+- The concept focuses on academic connection, shared interests, learning and campus life.
+- Student privacy, access control and moderation will be important if real accounts and user-generated content are introduced.
+- The current project does not verify an institution or confirm whether a visitor is a student.
+
+## Current implementation limits
+
+- Sign Up validates form input but does not create a secure account.
+- Password values are not saved.
+- Profile fields are stored only in the current browser.
+- Feed posts, comments and reactions are local to the browser and are not visible to other visitors.
+- The Dashboard timer and checklist run in the browser; checklist state is stored locally.
 - Privacy and Terms pages are drafts.
-- External DM Sans font loading requires network access; system fallbacks should remain.
-- Campus video assets are sizeable and may affect loading on mobile connections.
+- DM Sans is loaded from Google Fonts, so the browser needs an internet connection for that font; system fallbacks are available.
+- Large video assets may affect loading on slower connections.
 
-## Open questions
-- Which institutions and students may join?
-- What verification method is appropriate?
-- Which backend, database and hosting services will be selected?
-- What data is necessary, who may view it and how long is it retained?
-- What moderation and reporting processes are required?
-- What performance and browser support targets should be met?
+## Decisions still to make
 
-## Brand tokens
-| Colour | Hex | Use |
+- Which institutions and students should be eligible?
+- How should student identity be verified?
+- Which backend, database and hosting services should I use?
+- What information is actually necessary to collect?
+- Who should be able to see profile and feed information?
+- How long should data be kept, and how can a user delete it?
+- What moderation and reporting process is needed?
+- Which browsers, devices and performance targets should be supported?
+
+## Brand colours
+
+| Colour | Hex | Current role |
 |---|---|---|
 | Cream | `#F4EDE0` | Main background and light surfaces |
 | Navy | `#14213D` | Navigation, headings and dark sections |
-| Coral | `#FF6B5B` | Buttons, highlights and accents |
+| Coral | `#FF6B5B` | Actions, highlights and accents |
