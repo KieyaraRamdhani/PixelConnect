@@ -3575,3 +3575,61 @@ body.pc-feed-only-page {
   }
   .pc-feed-only-main .pc-x-mark span { display: none; }
 }
+
+
+/* Feed colour balance: navy and powder blue lead; coral is a restrained accent. */
+.pc-feed-only-main .pc-x-left,
+.pc-feed-only-main .pc-x-right {
+  background: #F4EDE0;
+}
+.pc-feed-only-main .pc-x-left {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(219,232,241,.8), transparent 30%),
+    #F4EDE0;
+}
+.pc-feed-only-main .pc-x-right {
+  background:
+    radial-gradient(circle at 95% 4%, rgba(219,232,241,.85), transparent 28%),
+    #F4EDE0;
+}
+.pc-feed-only-main .pc-x-post-shortcut {
+  background: #14213D;
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(20,33,61,.14);
+}
+.pc-feed-only-main .pc-x-post-shortcut:hover {
+  background: #263b60;
+  box-shadow: 0 10px 22px rgba(20,33,61,.18);
+}
+.pc-feed-only-main .pc-x-timeline-header .pc-feed-kicker { color: #DBE8F1; }
+.pc-feed-only-main .pc-x-tabs { background: #edf3f8; }
+.pc-feed-only-main .pc-x-tabs button:hover { background: #DBE8F1; }
+.pc-feed-only-main .pc-x-avatar {
+  background: linear-gradient(145deg, #14213D, #45658a);
+  color: #fff;
+  box-shadow: 0 0 0 4px rgba(108,145,184,.14);
+}
+.pc-feed-only-main .pc-feed-submit {
+  background: #14213D;
+  color: #fff;
+}
+.pc-feed-only-main .pc-feed-submit:hover { background: #263b60; }
+.pc-feed-only-main .pc-feed-card:nth-child(3n+1) .pc-feed-avatar {
+  background: #DBE8F1;
+  box-shadow: 0 0 0 2px #9bb6d0;
+}
+.pc-feed-only-main .pc-feed-card:nth-child(3n+1) .pc-feed-topic {
+  background: #edf3f8;
+  color: #34516f;
+}
+.pc-feed-only-main .pc-x-panel:first-of-type {
+  background: linear-gradient(145deg, #DBE8F1, #f3f7fb);
+}
+.pc-feed-only-main .pc-x-panel:first-of-type::after {
+  color: rgba(20,33,61,.07);
+}
+.pc-feed-only-main .pc-x-trends>a span { color: #45658a; }
+.pc-feed-only-main .pc-x-mark {
+  background: rgba(219,232,241,.72);
+}
+.pc-feed-only-main .pc-x-mark:hover { background: #DBE8F1; }
