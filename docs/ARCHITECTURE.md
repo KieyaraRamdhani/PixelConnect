@@ -1,39 +1,41 @@
-# Pixel Connect Architecture
+# How I Structured Pixel Connect
 
-## 1. Purpose
-Pixel Connect is a student-focused community website concept for academic introductions, shared interests, campus connection and peer learning.
+## Why I built it this way
 
-## 2. Current implementation
-The repository is a static HTML/CSS/vanilla JavaScript frontend. The homepage is `index.html`; supporting pages live in `pages/`.
+I started Pixel Connect as a student-community concept and kept the first version lightweight. I wanted to focus on the experience and understand how the pages and interactions fit together before introducing a backend or framework.
 
-- `index.html`: campus-video hero, project introduction and feature sections.
-- `pages/about.html`: project and campus story.
-- `pages/feed.html`: illustrative student feed and topic categories.
-- `pages/profile.html`: profile presentation populated from locally saved demo registration data.
-- `pages/signup.html`: validated registration form and live profile preview; profile fields are stored in browser local storage.
-- `pages/dashboard.html`: local study timer and checklist.
-- `pages/privacy.html` and `pages/terms.html`: draft policy pages.
+The current project is a static website built with HTML, CSS and vanilla JavaScript. The homepage is `index.html`, supporting pages are in `pages/`, styles are in `css/`, and browser-side functionality is in `js/`.
 
-Shared styles are in `css/main.css`; shared navigation and presentation interactions are in `js/app.js`. Feature-specific browser logic is in `js/signup.js`, `js/profile.js` and `js/dashboard.js`.
+## Main parts of the project
 
-## 3. Repository layers
-| Layer | Location | Responsibility |
+| Part | Location | Responsibility |
 |---|---|---|
-| Entry point | `index.html` | Homepage |
+| Homepage | `index.html` | Introduces the project and links to the main pages |
 | Pages | `pages/` | About, Feed, Profile, Sign Up, Dashboard, Privacy and Terms |
-| Styles | `css/` | Shared visual system and responsive page styling |
-| Scripts | `js/` | Navigation, registration demo, profile rendering and dashboard tools |
-| Media | `assets/images/`, `assets/video/` | Campus and student-life visuals |
-| Brand | `assets/logos/` | Pixel Connect logo |
-| Documentation | `docs/` | Architecture, decisions, limitations and delivery notes |
+| Styles | `css/` | Shared design, page layouts and responsive rules |
+| Scripts | `js/` | Navigation, registration, profile, feed and dashboard behaviour |
+| Images and video | `assets/images/`, `assets/video/` | Campus and student-life visuals |
+| Brand assets | `assets/logos/` | Pixel Connect logo |
+| Documentation | `docs/` | Decisions, limitations, plans and technical notes |
 
-## 4. Current data and interaction flow
-A visitor opens the homepage and navigates to Sign Up. The registration script validates the entered fields, checks for a duplicate local email and saves the profile fields (not the password) in `localStorage`. The Profile page reads that local record. The Dashboard saves its checklist state locally and runs a browser-based focus timer.
+## How the current interactions work
 
-These are single-browser demonstrations. There is no server, database, account authentication, email verification or cross-device sync. The Feed displays illustrative content and is not a live multi-user feed.
+- **Sign Up:** `signup.js` validates the form, checks for an existing local email and saves profile fields in browser local storage. It does not save the password or create a server account.
+- **Profile:** `profile.js` reads the locally saved demo profile and displays the available details. A visitor without a saved profile sees example content.
+- **Dashboard:** `dashboard.js` runs the focus timer and stores checklist completion in local storage.
+- **Feed:** `feed.js` loads starter posts and locally saved posts. Visitors can create posts, search, filter by topic, switch between For you and Latest, appreciate posts, comment and delete their own locally created posts.
+- **Shared interface:** `app.js` handles shared navigation and presentation behaviour.
 
-## 5. Assets and presentation
-The site uses the cream `#F4EDE0`, navy `#14213D` and coral `#FF6B5B` palette, DM Sans typography, campus photography, the Pixel Connect logo and local campus/student-life video. The shared navigation adapts to scrolling and mobile layouts.
+## Data boundary
 
-## 6. Future architecture
-Before moving beyond the prototype, define institutional eligibility, authentication, authorisation, privacy, moderation, retention and account deletion. Then select and document a backend, database and hosting approach. Do not present local demo data as secure production accounts.
+The browser is currently the only place where demo data is stored. There is no API, server, database, authentication provider, institutional email verification or cross-device synchronisation. A post created in one browser will not appear for another visitor.
+
+I keep this distinction clear because the interface demonstrates what the experience could look like, but it is not yet a production student platform.
+
+## Visual system
+
+I use the Pixel Connect palette: cream `#F4EDE0`, navy `#14213D` and coral `#FF6B5B`. DM Sans provides the main typography. Campus photography and video help give the pages a recognisable student-life identity.
+
+## What I would change before production
+
+I would first define student eligibility, authentication, access permissions, privacy, moderation, data retention and account deletion. After that, I would choose a backend, database and hosting setup and document how the frontend communicates with those services.
