@@ -3510,3 +3510,28 @@ body.pc-feed-only-page {
   .pc-feed-only-main .pc-x-trends>a,
   .pc-feed-only-main .pc-feed-actions button { transition: none; }
 }
+
+
+/* Feed-only navigation: stretch the shared navbar across the full viewport. */
+.pc-feed-only-page .site-header {
+  top: 0;
+  left: 0;
+  width: 100%;
+  max-width: none;
+  transform: none;
+  padding: 0;
+}
+.pc-feed-only-page .site-nav {
+  width: 100%;
+  min-height: 68px;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  border-radius: 0;
+  padding: .55rem clamp(1rem, 3vw, 2.75rem);
+  box-shadow: 0 5px 22px rgba(20,33,61,.09);
+}
+@media (max-width: 760px) {
+  .pc-feed-only-page .site-header { top: 0; width: 100%; }
+  .pc-feed-only-page .site-nav { border-radius: 0; }
+}
