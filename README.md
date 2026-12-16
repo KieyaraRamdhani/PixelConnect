@@ -4,8 +4,8 @@
   <img src="assets/logos/pixelconnectlogo.png" alt="Pixel Connect logo" width="112">
   <h2>A student-focused space for connection, learning and collaboration.</h2>
   <p>Connecting students through ideas, learning and community.</p>
-  <img src="assets/images/campus01.jpg" alt="Campus life" width="48%">
-  <img src="assets/images/students.jpg" alt="Students on campus" width="48%">
+  <img src="assets/images/campus01.jpg" alt="Campus life" width="48%" height="260" style="object-fit: cover;">
+  <img src="assets/images/students.jpg" alt="Students on campus" width="48%" height="260" style="object-fit: cover;">
 </div>
 
 ---
