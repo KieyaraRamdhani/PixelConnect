@@ -2902,3 +2902,95 @@ body.pc-feed-only-page {
 @media (prefers-reduced-motion: reduce) {
     .intro-next span:last-child { transition: none; }
 }
+
+
+/* Full-bleed intro panel: balanced columns with no cream frame or inset card. */
+.intro-section {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+    column-gap: clamp(2rem, 5vw, 5rem);
+    row-gap: 2rem;
+    padding: clamp(3.5rem, 6vw, 6rem) clamp(1.5rem, 6.5vw, 7rem) clamp(2.5rem, 4vw, 4rem);
+    border: 0;
+    border-radius: 0;
+    background: #DBE8F1;
+    box-shadow: none;
+}
+.intro-copy {
+    width: 100%;
+    max-width: 620px;
+    align-self: center;
+    justify-self: center;
+}
+.intro-copy h2 {
+    max-width: 100%;
+    font-size: clamp(2.8rem, 5vw, 5rem);
+}
+.intro-visual {
+    width: 100%;
+    min-height: clamp(430px, 48vw, 650px);
+    height: 100%;
+    align-self: stretch;
+    box-shadow: none;
+    background: #DBE8F1;
+}
+.intro-visual img {
+    width: 100%;
+    height: 100%;
+    min-height: clamp(430px, 48vw, 650px);
+    object-fit: cover;
+}
+.intro-image-index {
+    background: #fff;
+}
+.intro-image-caption {
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+.intro-next {
+    margin-top: .5rem;
+    padding-top: 1.25rem;
+    border-color: rgba(20,33,61,.2);
+}
+@media (min-width: 1500px) {
+    .intro-section {
+        padding-right: max(7rem, calc((100vw - 1500px) / 2));
+        padding-left: max(7rem, calc((100vw - 1500px) / 2));
+    }
+}
+@media (max-width: 800px) {
+    .intro-section {
+        grid-template-columns: 1fr;
+        padding: 4.5rem clamp(1.25rem, 5vw, 3rem) 2.5rem;
+        row-gap: 2.5rem;
+    }
+    .intro-copy {
+        max-width: 680px;
+        justify-self: start;
+    }
+    .intro-visual,
+    .intro-visual img {
+        min-height: 380px;
+        height: 380px;
+    }
+}
+@media (max-width: 600px) {
+    .intro-section {
+        padding: 3.5rem 1rem 2rem;
+        row-gap: 1.75rem;
+    }
+    .intro-visual,
+    .intro-visual img {
+        min-height: 300px;
+        height: 300px;
+    }
+    .intro-image-caption {
+        right: 0;
+        bottom: 0;
+        left: 0;
+    }
+}
