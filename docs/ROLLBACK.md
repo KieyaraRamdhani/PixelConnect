@@ -1,14 +1,14 @@
 # Rollback and Recovery
 
-## Source of truth
-Git history is the primary recovery mechanism for tracked project files. Inspect the commit and diff before reverting.
+I use Git history as the main way to recover project files if a change causes a problem. Before reverting anything, I check what changed and which version I actually want to restore.
 
 ## Recommended process
 1. Check the current branch and working tree.
-2. Identify the commit that introduced the unwanted change.
-3. Inspect the affected files and confirm the intended recovery point.
-4. Prefer a new revert commit so the history remains understandable.
-5. Preview the homepage and affected pages after recovery.
+2. Find the commit that introduced the unwanted change.
+3. Read the commit details and inspect the affected files.
+4. Confirm the version that should be restored.
+5. Prefer a new revert commit so the project history stays clear.
+6. Open the affected pages and check the result after the rollback.
 
 ## Reverting a commit
 ```bash
@@ -17,18 +17,19 @@ git revert <commit-sha>
 git push
 ```
 
-Replace `<commit-sha>` with the actual commit to revert.
+I replace `<commit-sha>` with the actual commit I want to revert.
 
 ## Restoring one file
-Inspect the file's history and restore the appropriate version in a new commit. Avoid force-pushing or resetting shared history unless explicitly agreed.
+I check that file's history, restore the correct version and commit the restoration as a new change. I avoid force-pushing or resetting shared history unless there is a clear reason and it has been agreed.
 
-## Recovery checks
-- Confirm `index.html` still links to `css/main.css`.
-- Confirm logo, image and video paths remain valid.
-- Check all page navigation destinations.
-- Confirm registration saves only demo profile fields, not passwords.
-- Confirm the profile page reads the local demo profile.
-- Confirm dashboard timer and checklist behaviour.
+## Checks after recovery
+- Confirm that `index.html` still loads the main stylesheet and scripts.
+- Check that the logo, images and videos still load.
+- Test navigation between the pages.
+- Confirm that registration saves profile fields only, not passwords.
+- Check that the Profile page reads the local demo profile.
+- Check the Dashboard timer and checklist.
+- Check Feed posting, search, filters, sorting, reactions and comments.
 - Preview desktop and mobile layouts.
 
-Do not describe local browser data as secure server accounts or illustrative feed content as a live social platform.
+I also make sure the documentation still describes the code after the rollback. Local browser data should never be described as secure server accounts, and the local Feed should not be described as a shared social platform.
