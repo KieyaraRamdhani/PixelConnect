@@ -1,19 +1,19 @@
 # Environment Configuration
 
-## Current status
-The current Pixel Connect prototype is a static HTML/CSS/vanilla JavaScript website. It does not require environment variables, API keys or a local `.env` file.
+## Current setup
+I do not need environment variables, API keys or a `.env` file to run the current Pixel Connect prototype. It is a static HTML, CSS and vanilla JavaScript website.
 
-## Browser-local data
-The sign-up demo stores profile fields in browser `localStorage`; it does not store passwords or transmit data to a server. The dashboard stores checklist completion state locally. These values are specific to the current browser profile and are not secure production storage.
+## Data stored in the browser
+The sign-up demo saves profile fields in browser `localStorage`. It does not save the password or send the information to a server. The Feed stores local demo posts and comments, and the Dashboard stores checklist completion. These values belong to the current browser profile and are not secure production storage.
 
-## Future server configuration
-If a backend is introduced, document required environment variable names here without committing actual secrets. Store credentials in the hosting provider's secret manager or an ignored local environment file. Never place API keys, database passwords, signing secrets or private credentials in frontend JavaScript or public repository files.
+## If I add a backend later
+I will document the names and purpose of required environment variables here, but I will never commit real secrets. API keys, database passwords, signing secrets and private credentials must be stored in the hosting provider's secret manager or an ignored local environment file. Secrets must never be placed in frontend JavaScript or public repository files.
 
-## Example future placeholders
+## Example placeholders
 ```env
-# Illustrative placeholders only — no backend is currently configured.
+# Example only. No backend is currently configured.
 # API_BASE_URL=
 # AUTH_PROVIDER_CLIENT_ID=
 ```
 
-Do not add real values to this template. Define the authentication, database and deployment providers before introducing configuration.
+I will add actual configuration requirements only after choosing the backend, authentication and database providers.
