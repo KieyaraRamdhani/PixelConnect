@@ -1,25 +1,35 @@
-# Change Log
+# Project Change Log
 
-This is a human-maintained summary of notable project changes. Git history remains the source of truth for exact file changes.
+I use this file as a readable overview of the main changes I have made to Pixel Connect. Git history contains the exact file-by-file changes and commit details.
 
 ## Website foundation
-- Created a campus-video homepage and moved styling into `css/main.css`.
-- Established the cream, navy and coral visual identity.
-- Added shared navigation, mobile menu and scroll-responsive navigation.
-- Added About, Feed, Profile, Sign Up, Dashboard, Privacy and Terms pages.
-- Added campus/student-life photography and video to supporting page experiences.
+- Created the homepage and its campus-video hero.
+- Established the Pixel Connect visual identity and shared navigation.
+- Added responsive styling and campus/student-life media.
+- Created the About, Feed, Profile, Sign Up and Dashboard pages.
+- Added draft Privacy and Terms pages.
+- Added campus photo-led sections.
 
-## Registration and student tools
-- Replaced the earlier sign-up placeholder with a student registration form.
-- Added client-side field validation, password confirmation, strength feedback and a live profile preview.
-- Added local demo profile creation using browser local storage; password values are not saved.
-- Updated the Profile page to display locally saved demo profile fields.
-- Added a Dashboard with a browser-based focus timer and locally persisted study checklist.
-- Added feed topic labels and retained illustrative sample posts.
+## Registration and study tools
+- Built the student registration form with client-side validation.
+- Added password confirmation, strength feedback and a live profile preview.
+- Added local demo profile creation without saving the password.
+- Connected the Profile page to locally saved demo profile information.
+- Built a Dashboard with a focus timer and a checklist that saves its state in the browser.
+
+## Feed
+- Built a campus-focused feed layout.
+- Added starter posts and topic categories.
+- Added local post creation and browser storage.
+- Added For you and Latest sorting.
+- Added topic filters and search.
+- Added reactions, comments and deletion for posts created by the current local demo profile.
+- Simplified the interface so the composer, posts and main actions are easier to follow.
 
 ## Documentation
-- Updated README with current pages, features, setup instructions, repository structure, campus imagery and clear prototype limitations.
-- Revised architecture, constraints, decisions, dependencies, roadmap and project checklist to reflect the current implementation.
+- Reworked the README and technical notes in a first-person voice.
+- Clarified which features are local demos and which are still future work.
+- Updated the roadmap, checklist, limitations and deployment notes to match the current prototype.
 
-## Known product gaps
-No backend, database, real authentication, student verification, cross-device profile sync or live social feed is connected. Privacy and Terms content requires review before collecting real information. Media rights, responsive behaviour, accessibility and performance still require checks.
+## Current gaps
+There is still no backend, database, real authentication, institutional verification, cross-device sync or shared social feed. Privacy and Terms content needs review, and media permissions, accessibility, responsive behaviour and performance still need to be checked.
