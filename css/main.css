@@ -2717,3 +2717,188 @@ body.pc-feed-only-page {
   .pc-feed-only-main .pc-x-left { display: none; }
   .pc-feed-only-main .pc-x-timeline { border: 0; }
 }
+
+
+/* Homepage introduction: a stronger visual bridge from the hero to the product preview. */
+.intro-section {
+    position: relative;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    align-items: center;
+    column-gap: clamp(2.5rem, 7vw, 7rem);
+    row-gap: 2.5rem;
+    padding-top: clamp(5rem, 9vw, 8rem);
+    padding-bottom: clamp(3rem, 6vw, 5rem);
+}
+.intro-copy { max-width: 540px; }
+.intro-overline {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    margin-bottom: clamp(2rem, 4vw, 3.5rem);
+    color: #14213D;
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .16em;
+}
+.intro-overline span:first-child {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border: 1px solid rgba(20,33,61,.24);
+    border-radius: 50%;
+    color: #FF6B5B;
+    letter-spacing: 0;
+}
+.intro-copy .section-eyebrow {
+    margin-bottom: .9rem;
+    color: #C65349;
+}
+.intro-copy h2 {
+    max-width: 620px;
+    margin: 0 0 1.35rem;
+    color: #14213D;
+    font-size: clamp(2.8rem, 5.4vw, 5.4rem);
+    font-weight: 800;
+    line-height: .99;
+    letter-spacing: -.075em;
+    text-wrap: balance;
+}
+.intro-copy h2 span { color: #C65349; }
+.intro-copy .intro-lead {
+    margin: 0 0 .55rem;
+    color: #14213D;
+    font-size: clamp(1.08rem, 1.6vw, 1.3rem);
+    font-weight: 800;
+    line-height: 1.5;
+}
+.intro-copy > p:not(.section-eyebrow):not(.intro-lead) {
+    max-width: 490px;
+    margin: 0;
+    color: #657087;
+    font-size: .98rem;
+    line-height: 1.85;
+}
+.intro-copy .intro-link {
+    margin-top: 1.6rem;
+    padding-bottom: .35rem;
+    border-bottom: 1px solid rgba(20,33,61,.28);
+    font-size: .9rem;
+}
+.intro-visual {
+    position: relative;
+    min-height: clamp(360px, 42vw, 550px);
+    overflow: visible;
+    border-radius: 0;
+    background: #DBE8F1;
+    box-shadow: 18px 18px 0 #F4EDE0;
+}
+.intro-visual::before {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    z-index: -1;
+    width: 42%;
+    height: 42%;
+    border-top: 1px solid #FF6B5B;
+    border-right: 1px solid #FF6B5B;
+    content: "";
+}
+.intro-visual img {
+    display: block;
+    width: 100%;
+    height: clamp(360px, 42vw, 550px);
+    min-height: 0;
+    object-fit: cover;
+    border-radius: 3px;
+}
+.intro-image-caption {
+    position: absolute;
+    right: 1.1rem;
+    bottom: 1.1rem;
+    left: 1.1rem;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.1rem 1.2rem;
+    background: rgba(20,33,61,.88);
+    color: #fff;
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+}
+.intro-image-caption span {
+    color: #FF8D80;
+    font-size: .62rem;
+    font-weight: 800;
+    letter-spacing: .13em;
+}
+.intro-image-caption strong {
+    font-size: clamp(1rem, 2vw, 1.45rem);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+    text-align: right;
+}
+.intro-image-index {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    padding: .55rem .7rem;
+    background: #F4EDE0;
+    color: #14213D;
+    font-size: .65rem;
+    font-weight: 900;
+    letter-spacing: .12em;
+}
+.intro-next {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid rgba(20,33,61,.16);
+    color: #14213D;
+    text-decoration: none;
+}
+.intro-next span:first-child {
+    color: #C65349;
+    font-size: .65rem;
+    font-weight: 900;
+    letter-spacing: .14em;
+}
+.intro-next strong { margin-left: auto; font-size: .86rem; }
+.intro-next span:last-child {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border: 1px solid rgba(20,33,61,.2);
+    border-radius: 50%;
+    transition: transform .2s ease, background .2s ease;
+}
+.intro-next:hover span:last-child { transform: translateY(3px); background: #F4EDE0; }
+@media (max-width: 800px) {
+    .intro-section {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        padding-top: 5rem;
+    }
+    .intro-copy { max-width: 680px; }
+    .intro-overline { margin-bottom: 2rem; }
+    .intro-visual { min-height: 380px; }
+    .intro-visual img { height: 380px; }
+}
+@media (max-width: 600px) {
+    .intro-section { padding-top: 4rem; padding-bottom: 3rem; }
+    .intro-copy h2 { font-size: clamp(2.65rem, 12vw, 4rem); }
+    .intro-visual, .intro-visual img { min-height: 300px; height: 300px; }
+    .intro-visual { box-shadow: 10px 10px 0 #F4EDE0; }
+    .intro-image-caption { right: .65rem; bottom: .65rem; left: .65rem; padding: .8rem; }
+    .intro-image-caption span { max-width: 110px; line-height: 1.5; }
+    .intro-next { gap: .6rem; }
+    .intro-next strong { font-size: .76rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .intro-next span:last-child { transition: none; }
+}
