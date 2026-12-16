@@ -1,33 +1,48 @@
 # Known Issues and Limitations
 
-This file distinguishes verified implementation gaps from items that still need browser testing.
+I use this file to keep track of what the current prototype cannot do yet and what still needs proper testing. I do not mark something as fixed just because the code has been changed; it needs to be checked in the browser as well.
 
 ## Current limitations
-| ID | Item | Status | Priority |
+
+| ID | Issue or limitation | Status | Priority |
 |---|---|---|---|
-| PC-001 | Registration is browser-only and not secure account authentication | Product capability gap | High |
-| PC-002 | Profile data does not sync between browsers or devices | Not implemented | High |
-| PC-003 | No backend, database or API is connected | Not implemented | High |
-| PC-004 | Feed posts, comments and reactions are local to one browser; no shared conversations or messaging | Product capability gap | High |
-| PC-005 | No institutional email verification or student eligibility checks | Not implemented | High |
-| PC-006 | Privacy and Terms pages are drafts | Review required before real data collection | High |
-| PC-007 | Campus video files are large and need performance checks on mobile/slow connections | Needs testing | Medium |
-| PC-008 | Responsive layout, keyboard navigation, focus states and reduced-motion behaviour need manual testing | Needs testing | Medium |
-| PC-009 | Campus media usage permissions should be confirmed before public release | Verify rights/permissions | High |
+| PC-001 | Registration is a browser demo, not secure account authentication | Not implemented | High |
+| PC-002 | Profile information does not sync across browsers or devices | Not implemented | High |
+| PC-003 | There is no backend, database or API | Not implemented | High |
+| PC-004 | Feed posts, comments and reactions are stored locally and are not shared with other visitors | Prototype limitation | High |
+| PC-005 | Student email addresses are not verified and institutional eligibility is not checked | Not implemented | High |
+| PC-006 | Privacy and Terms pages are drafts | Review required | High |
+| PC-007 | Campus video files may affect loading on mobile or slower connections | Needs testing | Medium |
+| PC-008 | Responsive layouts, keyboard navigation, focus states and reduced-motion behaviour need manual checks | Needs testing | Medium |
+| PC-009 | Permission to publish all campus images and videos must be confirmed | Needs confirmation | High |
 
-## Implemented browser-side behaviour
-- Shared responsive navigation and scroll-state styling.
-- Sign-up form validation, password confirmation, live profile preview and local demo profile creation.
-- Profile page reads the local profile record.
-- Dashboard timer and checklist; checklist state is saved in local storage.
-- Feed demo: create, search, filter, appreciate/unappreciate, comment on and delete the current user's posts; data persists in local storage on this device only.
-- Feed sample posts are fictional starter content; there is no shared multi-user feed.
+## What currently works in the browser
 
-## Security and data notes
-The registration form does not store the password. Profile fields are stored in browser local storage and can be viewed or changed by anyone with access to that browser profile. This is not suitable for sensitive or production student information. Do not use a reused password in the demo.
+- Shared navigation and mobile menu.
+- Sign-up form validation, password confirmation and live profile preview.
+- Local demo profile creation without saving the password.
+- Profile page reading locally saved profile details.
+- Dashboard focus timer and locally saved checklist.
+- Feed post creation, search, topic filtering and For you/Latest sorting.
+- Feed reactions, comments and deletion of posts created by the current local demo profile.
+- Local storage persistence for the demo feed and profile.
 
-## Verification notes
-No automated test suite or build pipeline is currently configured. Browser-level responsive, accessibility, performance and cross-browser checks remain outstanding.
+## Security and privacy notes
 
-## Reporting a new issue
-Include the page, browser/device, steps to reproduce, expected result, actual result and (if relevant) a screenshot or console error. Mark an issue resolved only after testing the fix.
+The registration form does not store the password. It does store profile fields in browser local storage, which is not secure storage and can be accessed by someone using the same browser profile. The feed also stores posts and comments locally. Visitors should not enter sensitive information into the prototype.
+
+## Testing still required
+
+There is no automated test suite or CI pipeline configured yet. I still need to test the site in current browsers and at desktop, tablet and mobile widths. Keyboard access, screen-reader behaviour, contrast, media loading and performance also need review.
+
+## Reporting an issue
+
+When I record a new issue, I include:
+1. The page where it happens.
+2. Browser and device.
+3. Steps to reproduce it.
+4. What I expected to happen.
+5. What actually happened.
+6. A screenshot or console error, if available.
+
+I only mark an issue as resolved after checking the change.
